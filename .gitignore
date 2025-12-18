@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# Jupyter and notebook checkpoints
+.ipynb_checkpoints/
+
+# Data and model artifacts
+/data/raw/
+/data/synthetic/
+/models/*.joblib
+/models/*.pkl
+/models/*.png
+/features/features.csv
+/rag/catalog_embeddings.pkl
+/rag/catalog_chunks.pkl
+
+# Environment and secrets
+.env
+
+# Streamlit and FastAPI
+.streamlit/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# VSCode
+.vscode/

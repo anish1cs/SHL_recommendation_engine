@@ -1,0 +1,19 @@
+pandas
+numpy
+scikit-learn
+joblib
+
+fastapi
+uvicorn
+streamlit
+
+sentence-transformers
+requests
+python-dotenv
+
+matplotlib
+shap
+
+# Optional: for XGBoost/LightGBM support
+# xgboost
+# lightgbm

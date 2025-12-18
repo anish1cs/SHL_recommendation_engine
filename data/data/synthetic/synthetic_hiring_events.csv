@@ -1,0 +1,5001 @@
+job_level,assessment_type,hired,performance_score
+Professional,Skills,1,69
+Technical,Skills,0,68
+Graduate,Cognitive,1,76
+Executive,Personality,1,80
+Executive,Personality,0,74
+Technical,Skills,1,91
+Entry,Skills,0,64
+Graduate,Situational Judgement,0,55
+Technical,Skills,1,80
+Executive,Personality,1,58
+Managerial,Skills,0,78
+Entry,Cognitive,0,76
+Professional,Skills,0,70
+Entry,Cognitive,1,81
+Graduate,Cognitive,0,87
+Executive,Personality,1,81
+Professional,Skills,1,70
+Entry,Skills,0,72
+Technical,Skills,1,84
+Entry,Personality,0,54
+Entry,Personality,1,98
+Entry,Cognitive,0,100
+Entry,Cognitive,1,77
+Executive,Personality,1,90
+Executive,Personality,0,86
+Professional,Situational Judgement,0,44
+Entry,Situational Judgement,1,60
+Managerial,Skills,0,65
+Technical,Skills,1,86
+Entry,Cognitive,1,43
+Professional,Situational Judgement,1,41
+Graduate,Situational Judgement,1,88
+Entry,Situational Judgement,0,60
+Managerial,Skills,0,61
+Professional,Situational Judgement,0,53
+Graduate,Cognitive,1,72
+Technical,Cognitive,0,73
+Executive,Personality,1,82
+Graduate,Situational Judgement,1,64
+Professional,Cognitive,0,78
+Professional,Cognitive,0,73
+Technical,Skills,1,88
+Entry,Cognitive,0,64
+Managerial,Personality,1,99
+Technical,Cognitive,1,87
+Graduate,Cognitive,0,76
+Technical,Skills,0,75
+Professional,Cognitive,1,76
+Graduate,Cognitive,0,76
+Professional,Situational Judgement,0,63
+Graduate,Cognitive,1,88
+Entry,Personality,0,91
+Graduate,Cognitive,1,87
+Managerial,Situational Judgement,1,72
+Managerial,Skills,1,86
+Executive,Personality,1,65
+Entry,Personality,0,74
+Entry,Skills,0,88
+Graduate,Situational Judgement,1,74
+Technical,Skills,1,86
+Managerial,Situational Judgement,0,71
+Technical,Skills,0,79
+Executive,Personality,0,85
+Graduate,Cognitive,1,95
+Managerial,Personality,0,86
+Graduate,Cognitive,0,95
+Professional,Skills,0,90
+Graduate,Cognitive,0,85
+Executive,Personality,0,68
+Technical,Skills,1,86
+Entry,Cognitive,1,62
+Technical,Skills,1,78
+Professional,Personality,0,73
+Technical,Skills,1,72
+Graduate,Situational Judgement,0,64
+Entry,Personality,1,60
+Technical,Skills,1,65
+Executive,Personality,0,75
+Entry,Cognitive,0,88
+Graduate,Cognitive,1,86
+Executive,Personality,0,92
+Managerial,Situational Judgement,0,77
+Technical,Cognitive,1,80
+Executive,Personality,1,92
+Technical,Skills,1,82
+Graduate,Cognitive,1,64
+Graduate,Situational Judgement,1,60
+Entry,Personality,0,85
+Managerial,Personality,0,76
+Entry,Personality,1,79
+Managerial,Personality,0,77
+Managerial,Personality,0,67
+Entry,Situational Judgement,0,100
+Executive,Personality,0,93
+Graduate,Situational Judgement,1,79
+Entry,Situational Judgement,0,96
+Executive,Personality,1,84
+Professional,Cognitive,1,87
+Entry,Situational Judgement,1,67
+Executive,Personality,0,51
+Technical,Skills,0,77
+Technical,Skills,1,74
+Professional,Cognitive,1,57
+Technical,Skills,0,91
+Managerial,Skills,0,60
+Technical,Skills,1,91
+Technical,Skills,1,86
+Graduate,Cognitive,0,68
+Graduate,Cognitive,1,77
+Entry,Cognitive,1,95
+Managerial,Personality,0,62
+Entry,Cognitive,1,89
+Technical,Skills,1,92
+Technical,Skills,0,85
+Entry,Situational Judgement,0,48
+Graduate,Cognitive,1,77
+Professional,Situational Judgement,0,79
+Executive,Skills,1,90
+Graduate,Cognitive,1,88
+Graduate,Situational Judgement,0,74
+Graduate,Situational Judgement,0,88
+Entry,Situational Judgement,1,75
+Professional,Cognitive,0,52
+Executive,Personality,1,72
+Entry,Personality,1,75
+Graduate,Cognitive,0,64
+Managerial,Situational Judgement,0,92
+Professional,Situational Judgement,0,55
+Executive,Personality,1,65
+Technical,Skills,1,82
+Technical,Skills,1,70
+Professional,Situational Judgement,0,59
+Managerial,Personality,0,43
+Graduate,Cognitive,1,87
+Technical,Skills,1,86
+Executive,Personality,0,77
+Professional,Skills,1,79
+Executive,Personality,0,81
+Executive,Personality,1,77
+Professional,Situational Judgement,0,66
+Entry,Situational Judgement,1,62
+Managerial,Personality,1,83
+Professional,Situational Judgement,1,57
+Technical,Cognitive,0,68
+Professional,Skills,0,65
+Graduate,Cognitive,1,79
+Managerial,Situational Judgement,1,35
+Executive,Personality,1,69
+Professional,Situational Judgement,1,50
+Professional,Cognitive,0,52
+Executive,Personality,1,58
+Executive,Personality,0,84
+Professional,Personality,0,78
+Technical,Skills,1,69
+Professional,Skills,1,41
+Executive,Personality,1,84
+Graduate,Cognitive,0,61
+Executive,Personality,1,94
+Graduate,Situational Judgement,0,77
+Executive,Personality,1,86
+Entry,Situational Judgement,0,70
+Managerial,Skills,1,78
+Entry,Cognitive,0,65
+Graduate,Situational Judgement,0,63
+Professional,Situational Judgement,1,65
+Graduate,Cognitive,0,76
+Executive,Skills,0,59
+Managerial,Situational Judgement,1,65
+Entry,Personality,1,61
+Professional,Personality,0,57
+Entry,Situational Judgement,1,49
+Entry,Skills,0,59
+Managerial,Personality,1,70
+Managerial,Situational Judgement,1,75
+Managerial,Situational Judgement,0,76
+Graduate,Cognitive,0,72
+Entry,Cognitive,0,92
+Technical,Skills,0,78
+Graduate,Situational Judgement,1,82
+Technical,Cognitive,0,86
+Technical,Skills,1,91
+Technical,Skills,0,72
+Professional,Personality,1,45
+Executive,Skills,0,64
+Graduate,Cognitive,0,71
+Graduate,Cognitive,0,87
+Graduate,Cognitive,0,72
+Graduate,Situational Judgement,0,58
+Technical,Skills,0,73
+Graduate,Cognitive,1,81
+Entry,Personality,0,70
+Technical,Cognitive,0,85
+Executive,Personality,1,71
+Managerial,Personality,1,82
+Graduate,Cognitive,1,80
+Graduate,Cognitive,0,68
+Managerial,Personality,1,66
+Entry,Skills,1,43
+Technical,Skills,1,89
+Entry,Personality,1,87
+Executive,Personality,1,62
+Executive,Personality,0,73
+Executive,Skills,1,65
+Professional,Personality,1,58
+Entry,Personality,1,71
+Professional,Personality,1,84
+Managerial,Skills,0,100
+Professional,Situational Judgement,1,68
+Professional,Cognitive,1,88
+Graduate,Situational Judgement,1,76
+Managerial,Situational Judgement,0,77
+Technical,Cognitive,0,67
+Executive,Skills,1,80
+Professional,Cognitive,0,81
+Entry,Skills,1,67
+Executive,Personality,1,74
+Managerial,Situational Judgement,0,73
+Managerial,Situational Judgement,0,51
+Graduate,Situational Judgement,0,88
+Executive,Personality,1,100
+Entry,Situational Judgement,1,72
+Entry,Situational Judgement,0,67
+Entry,Situational Judgement,1,69
+Executive,Personality,0,94
+Technical,Skills,0,86
+Managerial,Personality,1,92
+Entry,Situational Judgement,1,27
+Executive,Personality,1,70
+Managerial,Skills,0,85
+Graduate,Situational Judgement,0,71
+Technical,Skills,0,68
+Executive,Skills,1,67
+Entry,Skills,0,82
+Managerial,Personality,0,56
+Executive,Personality,1,60
+Graduate,Cognitive,1,66
+Entry,Personality,1,96
+Executive,Personality,1,95
+Graduate,Cognitive,1,85
+Entry,Situational Judgement,0,85
+Executive,Personality,1,78
+Technical,Cognitive,1,87
+Entry,Personality,1,83
+Graduate,Situational Judgement,0,74
+Graduate,Cognitive,1,71
+Graduate,Situational Judgement,0,77
+Professional,Situational Judgement,0,60
+Executive,Personality,1,88
+Executive,Personality,1,75
+Managerial,Personality,1,98
+Executive,Personality,0,53
+Managerial,Personality,1,90
+Executive,Personality,1,63
+Managerial,Personality,1,78
+Executive,Personality,0,77
+Professional,Personality,0,66
+Entry,Situational Judgement,1,61
+Technical,Skills,0,96
+Professional,Cognitive,0,69
+Executive,Personality,1,78
+Entry,Cognitive,0,51
+Professional,Cognitive,0,70
+Professional,Cognitive,1,60
+Managerial,Skills,0,60
+Entry,Personality,1,74
+Entry,Situational Judgement,1,63
+Entry,Skills,1,51
+Technical,Skills,0,81
+Entry,Personality,0,71
+Graduate,Situational Judgement,1,47
+Entry,Skills,1,100
+Graduate,Cognitive,1,98
+Professional,Skills,1,57
+Professional,Personality,1,61
+Graduate,Cognitive,0,64
+Technical,Cognitive,0,68
+Entry,Situational Judgement,1,78
+Managerial,Personality,0,94
+Executive,Personality,1,83
+Professional,Cognitive,0,74
+Entry,Cognitive,0,71
+Executive,Skills,1,76
+Managerial,Personality,0,69
+Executive,Skills,1,63
+Executive,Skills,1,82
+Graduate,Situational Judgement,0,100
+Entry,Personality,1,100
+Entry,Skills,0,65
+Professional,Cognitive,0,58
+Entry,Skills,0,81
+Graduate,Situational Judgement,0,43
+Managerial,Personality,1,84
+Managerial,Situational Judgement,0,93
+Entry,Cognitive,1,89
+Managerial,Personality,0,89
+Graduate,Cognitive,0,91
+Professional,Situational Judgement,1,33
+Entry,Skills,0,92
+Executive,Skills,1,75
+Professional,Situational Judgement,1,56
+Entry,Skills,1,60
+Entry,Skills,0,67
+Graduate,Cognitive,0,64
+Professional,Personality,0,61
+Graduate,Situational Judgement,0,59
+Entry,Personality,1,85
+Managerial,Personality,0,79
+Executive,Personality,0,60
+Entry,Personality,1,87
+Graduate,Cognitive,0,86
+Technical,Skills,0,95
+Executive,Personality,0,100
+Executive,Personality,1,97
+Managerial,Personality,1,73
+Executive,Personality,0,72
+Executive,Personality,0,97
+Technical,Skills,0,81
+Technical,Skills,1,77
+Executive,Personality,0,72
+Entry,Skills,0,79
+Technical,Skills,1,66
+Managerial,Skills,1,79
+Graduate,Cognitive,0,70
+Technical,Skills,1,81
+Entry,Skills,1,64
+Technical,Skills,1,70
+Graduate,Situational Judgement,0,91
+Technical,Skills,1,99
+Entry,Situational Judgement,1,76
+Graduate,Cognitive,1,82
+Professional,Skills,1,81
+Executive,Personality,0,72
+Managerial,Personality,1,51
+Graduate,Cognitive,1,77
+Professional,Personality,0,67
+Technical,Skills,0,82
+Graduate,Situational Judgement,1,90
+Entry,Personality,0,65
+Entry,Skills,0,61
+Entry,Skills,0,81
+Executive,Skills,0,61
+Graduate,Cognitive,0,83
+Entry,Personality,0,56
+Technical,Skills,1,69
+Executive,Personality,1,71
+Technical,Cognitive,0,47
+Professional,Skills,1,65
+Professional,Situational Judgement,0,99
+Entry,Situational Judgement,0,47
+Professional,Personality,1,83
+Managerial,Situational Judgement,1,60
+Managerial,Personality,1,76
+Executive,Personality,0,65
+Professional,Skills,1,68
+Managerial,Personality,1,82
+Managerial,Personality,0,74
+Graduate,Cognitive,0,77
+Managerial,Situational Judgement,0,43
+Managerial,Situational Judgement,0,62
+Entry,Skills,0,95
+Technical,Skills,1,78
+Entry,Skills,1,67
+Managerial,Personality,1,76
+Entry,Cognitive,0,74
+Managerial,Situational Judgement,1,99
+Managerial,Situational Judgement,0,64
+Executive,Personality,0,84
+Entry,Personality,1,49
+Executive,Skills,0,55
+Graduate,Cognitive,1,72
+Executive,Personality,1,77
+Executive,Skills,0,65
+Managerial,Personality,1,88
+Entry,Personality,0,61
+Managerial,Situational Judgement,1,51
+Entry,Cognitive,0,57
+Executive,Personality,1,77
+Entry,Personality,1,65
+Technical,Skills,1,95
+Professional,Personality,0,73
+Professional,Personality,0,78
+Executive,Personality,0,62
+Technical,Skills,1,77
+Executive,Personality,1,91
+Entry,Situational Judgement,1,65
+Professional,Cognitive,1,76
+Professional,Cognitive,0,50
+Graduate,Cognitive,1,86
+Executive,Skills,0,88
+Professional,Skills,0,64
+Professional,Personality,1,53
+Graduate,Cognitive,0,85
+Entry,Cognitive,0,58
+Entry,Skills,0,69
+Entry,Personality,1,100
+Technical,Cognitive,1,75
+Executive,Personality,0,81
+Entry,Cognitive,1,84
+Managerial,Situational Judgement,1,51
+Managerial,Personality,1,78
+Technical,Skills,1,83
+Entry,Situational Judgement,1,55
+Professional,Situational Judgement,1,90
+Professional,Situational Judgement,0,98
+Managerial,Personality,0,82
+Entry,Skills,0,100
+Technical,Skills,0,83
+Managerial,Skills,1,80
+Managerial,Skills,1,51
+Entry,Personality,1,61
+Professional,Skills,0,39
+Entry,Skills,0,58
+Graduate,Cognitive,0,85
+Managerial,Personality,1,77
+Managerial,Situational Judgement,1,41
+Technical,Skills,1,99
+Graduate,Cognitive,1,70
+Managerial,Personality,1,76
+Technical,Cognitive,1,56
+Managerial,Personality,1,87
+Professional,Skills,1,61
+Entry,Skills,0,59
+Technical,Cognitive,0,66
+Entry,Cognitive,0,65
+Professional,Skills,1,73
+Managerial,Skills,0,71
+Managerial,Personality,1,100
+Graduate,Cognitive,1,79
+Technical,Cognitive,0,78
+Executive,Skills,1,58
+Graduate,Cognitive,0,85
+Entry,Situational Judgement,0,59
+Executive,Personality,1,78
+Executive,Personality,1,84
+Graduate,Situational Judgement,0,88
+Technical,Skills,1,76
+Executive,Personality,1,92
+Entry,Personality,0,66
+Technical,Skills,1,82
+Executive,Skills,1,79
+Professional,Situational Judgement,1,91
+Executive,Skills,1,81
+Graduate,Cognitive,1,80
+Graduate,Cognitive,1,89
+Executive,Personality,0,68
+Entry,Personality,0,72
+Managerial,Skills,1,50
+Graduate,Situational Judgement,0,82
+Professional,Cognitive,0,77
+Professional,Situational Judgement,1,99
+Technical,Skills,0,84
+Technical,Skills,0,79
+Entry,Skills,1,42
+Entry,Situational Judgement,0,67
+Managerial,Personality,1,44
+Technical,Skills,1,74
+Graduate,Cognitive,0,64
+Professional,Personality,0,64
+Managerial,Personality,1,86
+Entry,Skills,0,49
+Professional,Personality,0,58
+Managerial,Situational Judgement,0,100
+Professional,Situational Judgement,1,66
+Professional,Cognitive,0,61
+Managerial,Skills,0,83
+Managerial,Skills,1,71
+Graduate,Cognitive,0,95
+Professional,Skills,1,68
+Technical,Cognitive,1,33
+Professional,Situational Judgement,1,63
+Managerial,Personality,0,86
+Executive,Personality,1,79
+Executive,Personality,1,74
+Professional,Situational Judgement,0,54
+Graduate,Cognitive,1,64
+Executive,Personality,0,72
+Managerial,Personality,0,100
+Technical,Cognitive,0,40
+Professional,Skills,0,79
+Entry,Skills,1,72
+Executive,Personality,1,70
+Executive,Personality,0,92
+Managerial,Personality,1,96
+Executive,Personality,1,70
+Executive,Personality,1,78
+Entry,Personality,1,86
+Graduate,Cognitive,1,85
+Graduate,Cognitive,1,83
+Executive,Personality,1,56
+Entry,Situational Judgement,1,80
+Entry,Skills,0,79
+Professional,Cognitive,0,58
+Entry,Situational Judgement,0,85
+Entry,Situational Judgement,1,64
+Executive,Personality,1,60
+Managerial,Personality,1,70
+Graduate,Cognitive,0,82
+Professional,Personality,1,46
+Executive,Personality,1,62
+Technical,Cognitive,1,53
+Managerial,Personality,0,77
+Graduate,Situational Judgement,0,84
+Entry,Personality,1,55
+Entry,Skills,0,58
+Technical,Skills,0,94
+Entry,Skills,1,69
+Managerial,Situational Judgement,0,42
+Executive,Personality,0,84
+Executive,Personality,0,94
+Technical,Skills,1,92
+Technical,Cognitive,0,70
+Managerial,Situational Judgement,0,86
+Professional,Cognitive,0,68
+Professional,Skills,1,50
+Managerial,Skills,1,92
+Executive,Skills,0,80
+Managerial,Situational Judgement,1,67
+Entry,Cognitive,0,77
+Technical,Skills,0,81
+Entry,Skills,1,57
+Managerial,Skills,1,46
+Technical,Skills,1,70
+Graduate,Cognitive,1,77
+Graduate,Situational Judgement,1,78
+Technical,Skills,1,75
+Graduate,Situational Judgement,1,72
+Technical,Cognitive,0,89
+Entry,Personality,0,55
+Managerial,Personality,0,66
+Managerial,Personality,1,62
+Graduate,Cognitive,0,87
+Technical,Skills,0,77
+Professional,Cognitive,1,46
+Graduate,Cognitive,0,78
+Executive,Personality,1,83
+Graduate,Situational Judgement,1,49
+Entry,Cognitive,1,73
+Professional,Cognitive,1,67
+Entry,Cognitive,0,79
+Professional,Skills,0,58
+Entry,Skills,1,55
+Technical,Skills,1,80
+Technical,Skills,1,71
+Executive,Personality,1,93
+Managerial,Personality,1,86
+Graduate,Situational Judgement,0,96
+Graduate,Situational Judgement,0,75
+Managerial,Personality,1,68
+Entry,Cognitive,1,81
+Executive,Personality,1,77
+Entry,Skills,1,68
+Professional,Personality,1,64
+Graduate,Cognitive,1,92
+Entry,Cognitive,1,60
+Professional,Personality,1,78
+Professional,Cognitive,1,64
+Professional,Skills,1,62
+Executive,Skills,0,35
+Executive,Personality,1,82
+Professional,Situational Judgement,0,72
+Graduate,Cognitive,0,88
+Technical,Skills,0,73
+Executive,Personality,1,73
+Professional,Cognitive,0,66
+Technical,Skills,0,78
+Professional,Personality,1,71
+Entry,Situational Judgement,0,45
+Managerial,Skills,1,55
+Graduate,Situational Judgement,1,64
+Entry,Situational Judgement,1,55
+Professional,Cognitive,1,74
+Entry,Personality,0,67
+Entry,Personality,1,82
+Professional,Skills,1,63
+Professional,Situational Judgement,1,68
+Managerial,Situational Judgement,0,97
+Graduate,Situational Judgement,0,56
+Technical,Cognitive,0,65
+Executive,Personality,0,67
+Graduate,Cognitive,0,66
+Professional,Cognitive,0,74
+Graduate,Cognitive,0,82
+Professional,Personality,1,69
+Professional,Situational Judgement,0,93
+Managerial,Personality,1,71
+Technical,Skills,0,81
+Entry,Skills,0,90
+Technical,Cognitive,0,71
+Professional,Cognitive,1,95
+Entry,Situational Judgement,0,76
+Managerial,Personality,1,55
+Technical,Skills,1,75
+Graduate,Cognitive,1,74
+Entry,Situational Judgement,0,36
+Technical,Cognitive,0,60
+Technical,Cognitive,0,66
+Professional,Skills,0,84
+Professional,Skills,1,63
+Technical,Skills,1,88
+Graduate,Cognitive,0,73
+Professional,Skills,1,66
+Executive,Personality,0,69
+Graduate,Situational Judgement,0,87
+Managerial,Personality,1,60
+Technical,Skills,0,93
+Professional,Situational Judgement,1,76
+Executive,Personality,0,88
+Managerial,Situational Judgement,1,70
+Managerial,Situational Judgement,0,52
+Technical,Cognitive,1,83
+Managerial,Skills,0,72
+Technical,Cognitive,1,74
+Managerial,Personality,0,62
+Executive,Personality,1,68
+Entry,Skills,0,89
+Graduate,Situational Judgement,0,84
+Entry,Personality,1,65
+Professional,Skills,1,61
+Professional,Skills,1,86
+Professional,Personality,0,42
+Technical,Skills,1,86
+Professional,Situational Judgement,1,85
+Entry,Cognitive,0,75
+Managerial,Personality,0,87
+Professional,Situational Judgement,1,61
+Entry,Personality,1,86
+Managerial,Skills,0,23
+Entry,Situational Judgement,0,74
+Graduate,Situational Judgement,1,76
+Professional,Personality,0,72
+Professional,Situational Judgement,1,54
+Technical,Skills,0,74
+Professional,Personality,0,76
+Graduate,Situational Judgement,1,64
+Professional,Skills,0,54
+Professional,Situational Judgement,0,55
+Graduate,Cognitive,1,96
+Entry,Situational Judgement,1,93
+Executive,Personality,1,92
+Graduate,Cognitive,0,61
+Professional,Situational Judgement,1,84
+Executive,Personality,1,84
+Managerial,Personality,1,55
+Technical,Skills,0,86
+Executive,Personality,0,73
+Managerial,Skills,1,60
+Entry,Situational Judgement,0,55
+Managerial,Skills,0,88
+Professional,Situational Judgement,0,74
+Professional,Situational Judgement,1,86
+Executive,Skills,1,63
+Technical,Skills,0,69
+Managerial,Personality,0,65
+Professional,Situational Judgement,1,76
+Entry,Personality,1,77
+Technical,Skills,1,83
+Entry,Personality,0,51
+Professional,Cognitive,0,93
+Entry,Cognitive,0,69
+Entry,Personality,0,99
+Technical,Skills,0,87
+Entry,Cognitive,0,74
+Technical,Skills,1,62
+Managerial,Skills,0,83
+Professional,Cognitive,1,56
+Entry,Personality,0,88
+Managerial,Situational Judgement,1,48
+Professional,Situational Judgement,1,66
+Graduate,Cognitive,1,87
+Entry,Cognitive,0,69
+Entry,Situational Judgement,1,58
+Managerial,Situational Judgement,0,66
+Executive,Personality,1,92
+Entry,Personality,1,44
+Technical,Skills,1,94
+Graduate,Cognitive,1,82
+Entry,Personality,0,90
+Managerial,Personality,0,76
+Graduate,Cognitive,1,92
+Entry,Cognitive,0,72
+Entry,Cognitive,0,75
+Professional,Situational Judgement,0,63
+Executive,Skills,1,62
+Graduate,Cognitive,0,67
+Graduate,Cognitive,1,82
+Entry,Cognitive,0,88
+Entry,Situational Judgement,1,78
+Graduate,Cognitive,1,59
+Managerial,Personality,0,79
+Graduate,Cognitive,1,95
+Professional,Situational Judgement,0,87
+Executive,Skills,1,80
+Executive,Personality,1,74
+Entry,Situational Judgement,1,69
+Technical,Skills,0,84
+Managerial,Skills,1,59
+Executive,Personality,1,98
+Executive,Skills,0,76
+Technical,Cognitive,0,90
+Executive,Personality,1,52
+Managerial,Situational Judgement,1,54
+Graduate,Situational Judgement,1,90
+Entry,Skills,1,82
+Entry,Skills,0,73
+Managerial,Situational Judgement,1,87
+Executive,Personality,0,50
+Professional,Situational Judgement,0,62
+Graduate,Cognitive,1,84
+Entry,Personality,0,91
+Graduate,Cognitive,1,100
+Graduate,Situational Judgement,1,58
+Graduate,Situational Judgement,0,41
+Professional,Situational Judgement,1,57
+Technical,Skills,1,80
+Technical,Skills,0,90
+Graduate,Situational Judgement,0,95
+Executive,Skills,1,59
+Executive,Skills,0,83
+Technical,Skills,0,67
+Managerial,Skills,1,79
+Entry,Situational Judgement,0,89
+Managerial,Personality,1,97
+Entry,Skills,0,79
+Entry,Situational Judgement,1,77
+Entry,Situational Judgement,1,80
+Entry,Situational Judgement,0,66
+Technical,Skills,1,82
+Graduate,Cognitive,1,62
+Entry,Skills,1,65
+Professional,Situational Judgement,1,56
+Graduate,Cognitive,0,79
+Executive,Personality,1,87
+Managerial,Situational Judgement,1,78
+Graduate,Cognitive,0,87
+Professional,Situational Judgement,1,45
+Executive,Personality,1,79
+Managerial,Situational Judgement,1,98
+Professional,Cognitive,1,67
+Managerial,Personality,1,69
+Professional,Situational Judgement,0,64
+Technical,Skills,1,67
+Entry,Cognitive,0,87
+Managerial,Situational Judgement,0,73
+Graduate,Cognitive,1,79
+Professional,Skills,1,70
+Managerial,Personality,0,61
+Entry,Personality,0,71
+Graduate,Situational Judgement,0,57
+Executive,Personality,1,75
+Managerial,Situational Judgement,1,78
+Entry,Skills,1,77
+Technical,Skills,0,100
+Managerial,Personality,1,74
+Managerial,Situational Judgement,0,52
+Executive,Personality,0,83
+Technical,Skills,1,75
+Managerial,Situational Judgement,1,86
+Graduate,Cognitive,0,78
+Professional,Skills,1,68
+Graduate,Situational Judgement,0,81
+Entry,Cognitive,1,74
+Professional,Cognitive,0,58
+Technical,Cognitive,1,90
+Professional,Situational Judgement,0,76
+Technical,Skills,1,82
+Managerial,Situational Judgement,1,55
+Executive,Personality,0,91
+Professional,Cognitive,1,67
+Managerial,Skills,1,58
+Graduate,Cognitive,0,80
+Entry,Cognitive,1,93
+Graduate,Cognitive,1,80
+Managerial,Personality,1,100
+Professional,Skills,0,72
+Professional,Cognitive,1,87
+Graduate,Situational Judgement,1,68
+Executive,Personality,1,85
+Executive,Skills,0,70
+Professional,Situational Judgement,1,66
+Graduate,Cognitive,0,69
+Managerial,Personality,0,98
+Managerial,Personality,0,72
+Entry,Personality,1,98
+Technical,Skills,1,84
+Graduate,Situational Judgement,1,85
+Technical,Cognitive,1,80
+Managerial,Situational Judgement,1,46
+Executive,Personality,0,93
+Managerial,Situational Judgement,0,54
+Graduate,Cognitive,1,71
+Entry,Personality,1,82
+Executive,Personality,1,63
+Technical,Skills,1,79
+Executive,Personality,1,88
+Executive,Skills,1,72
+Managerial,Personality,1,65
+Executive,Personality,1,63
+Entry,Cognitive,0,54
+Entry,Personality,1,65
+Technical,Skills,1,82
+Technical,Skills,0,84
+Professional,Situational Judgement,0,93
+Managerial,Personality,1,100
+Technical,Skills,1,89
+Graduate,Situational Judgement,0,71
+Graduate,Situational Judgement,1,78
+Graduate,Cognitive,1,61
+Graduate,Situational Judgement,1,79
+Graduate,Cognitive,0,83
+Technical,Skills,1,80
+Graduate,Cognitive,1,89
+Managerial,Personality,0,83
+Managerial,Personality,1,59
+Graduate,Cognitive,1,88
+Professional,Skills,1,47
+Graduate,Cognitive,0,62
+Executive,Personality,1,89
+Professional,Skills,1,55
+Technical,Skills,0,85
+Graduate,Situational Judgement,0,77
+Executive,Skills,1,71
+Entry,Skills,0,79
+Graduate,Situational Judgement,0,79
+Graduate,Cognitive,1,82
+Entry,Situational Judgement,1,67
+Professional,Situational Judgement,0,86
+Entry,Cognitive,0,84
+Managerial,Situational Judgement,0,100
+Managerial,Personality,1,63
+Graduate,Cognitive,0,84
+Graduate,Situational Judgement,0,63
+Technical,Skills,1,79
+Professional,Cognitive,1,76
+Executive,Personality,0,79
+Professional,Skills,0,96
+Graduate,Situational Judgement,1,73
+Technical,Skills,0,80
+Technical,Cognitive,1,85
+Entry,Personality,1,55
+Entry,Skills,1,68
+Entry,Situational Judgement,0,68
+Professional,Personality,0,83
+Entry,Situational Judgement,1,64
+Graduate,Situational Judgement,0,77
+Graduate,Situational Judgement,0,76
+Managerial,Personality,0,82
+Entry,Situational Judgement,0,50
+Entry,Situational Judgement,0,57
+Technical,Skills,1,86
+Graduate,Cognitive,1,76
+Graduate,Situational Judgement,0,55
+Entry,Situational Judgement,1,64
+Graduate,Cognitive,1,82
+Professional,Situational Judgement,0,70
+Entry,Skills,0,64
+Entry,Cognitive,0,47
+Professional,Personality,1,92
+Professional,Situational Judgement,1,69
+Technical,Cognitive,1,69
+Graduate,Situational Judgement,1,60
+Technical,Skills,1,81
+Managerial,Situational Judgement,0,76
+Managerial,Situational Judgement,0,69
+Professional,Skills,1,52
+Executive,Personality,1,50
+Entry,Personality,0,63
+Managerial,Personality,1,83
+Managerial,Personality,0,50
+Technical,Skills,1,90
+Entry,Situational Judgement,1,66
+Entry,Cognitive,1,66
+Professional,Cognitive,0,83
+Technical,Cognitive,0,70
+Technical,Skills,0,70
+Graduate,Cognitive,0,85
+Technical,Skills,1,87
+Entry,Personality,1,58
+Entry,Personality,0,64
+Managerial,Situational Judgement,1,71
+Technical,Cognitive,1,58
+Professional,Situational Judgement,1,60
+Executive,Personality,1,77
+Entry,Personality,0,49
+Graduate,Cognitive,1,70
+Technical,Cognitive,0,69
+Graduate,Cognitive,1,75
+Entry,Skills,0,74
+Executive,Personality,0,72
+Managerial,Personality,1,81
+Entry,Personality,0,51
+Technical,Skills,1,90
+Professional,Cognitive,1,72
+Entry,Situational Judgement,1,50
+Graduate,Cognitive,1,95
+Entry,Personality,0,92
+Entry,Personality,0,56
+Entry,Skills,1,77
+Technical,Skills,1,100
+Graduate,Cognitive,1,62
+Graduate,Situational Judgement,1,53
+Entry,Cognitive,1,62
+Entry,Situational Judgement,0,91
+Professional,Situational Judgement,1,70
+Managerial,Situational Judgement,1,60
+Managerial,Personality,0,84
+Professional,Skills,0,72
+Executive,Personality,1,91
+Graduate,Cognitive,1,98
+Managerial,Situational Judgement,0,93
+Managerial,Situational Judgement,1,83
+Managerial,Personality,1,75
+Executive,Personality,1,74
+Professional,Situational Judgement,1,72
+Managerial,Skills,1,72
+Executive,Personality,1,90
+Technical,Cognitive,1,74
+Professional,Cognitive,1,65
+Graduate,Cognitive,1,88
+Professional,Skills,0,96
+Graduate,Cognitive,1,73
+Executive,Personality,0,99
+Graduate,Cognitive,1,86
+Technical,Cognitive,0,77
+Entry,Skills,0,77
+Technical,Cognitive,0,81
+Managerial,Situational Judgement,1,67
+Executive,Skills,0,68
+Technical,Skills,1,89
+Entry,Cognitive,0,95
+Managerial,Personality,0,67
+Executive,Personality,1,63
+Managerial,Skills,0,63
+Entry,Personality,1,59
+Technical,Skills,0,75
+Executive,Personality,1,69
+Managerial,Situational Judgement,0,62
+Graduate,Situational Judgement,1,70
+Professional,Skills,1,63
+Managerial,Personality,1,67
+Professional,Situational Judgement,0,91
+Technical,Skills,1,68
+Professional,Personality,1,54
+Managerial,Personality,1,63
+Graduate,Cognitive,1,79
+Entry,Personality,1,58
+Graduate,Cognitive,1,90
+Executive,Personality,0,81
+Graduate,Cognitive,1,100
+Professional,Situational Judgement,1,100
+Technical,Cognitive,1,75
+Professional,Cognitive,1,84
+Managerial,Personality,1,75
+Executive,Personality,1,58
+Executive,Personality,0,70
+Entry,Personality,0,31
+Entry,Skills,0,47
+Technical,Skills,1,87
+Professional,Situational Judgement,0,69
+Managerial,Skills,1,57
+Executive,Personality,1,97
+Executive,Personality,0,74
+Executive,Personality,1,85
+Professional,Cognitive,0,81
+Technical,Skills,0,81
+Executive,Skills,1,72
+Managerial,Personality,1,82
+Entry,Personality,1,63
+Technical,Skills,1,99
+Technical,Skills,1,88
+Graduate,Cognitive,1,92
+Managerial,Personality,0,78
+Managerial,Situational Judgement,0,73
+Graduate,Cognitive,0,81
+Professional,Personality,0,68
+Technical,Cognitive,1,88
+Graduate,Cognitive,1,75
+Professional,Cognitive,1,51
+Professional,Situational Judgement,0,94
+Graduate,Cognitive,1,62
+Executive,Personality,0,84
+Managerial,Personality,1,62
+Professional,Situational Judgement,0,58
+Executive,Skills,0,64
+Executive,Personality,1,75
+Executive,Personality,1,79
+Executive,Personality,1,77
+Entry,Cognitive,1,80
+Graduate,Cognitive,1,67
+Graduate,Situational Judgement,0,78
+Executive,Skills,1,64
+Entry,Personality,1,62
+Technical,Skills,1,88
+Managerial,Situational Judgement,1,47
+Entry,Personality,0,77
+Professional,Cognitive,1,61
+Executive,Skills,0,59
+Technical,Cognitive,0,47
+Technical,Skills,0,79
+Entry,Cognitive,0,82
+Executive,Personality,1,73
+Technical,Skills,1,81
+Graduate,Cognitive,1,85
+Entry,Cognitive,1,71
+Graduate,Situational Judgement,1,86
+Managerial,Situational Judgement,1,82
+Entry,Situational Judgement,1,69
+Professional,Personality,1,87
+Technical,Skills,1,69
+Professional,Cognitive,0,59
+Executive,Personality,1,84
+Entry,Personality,0,71
+Professional,Skills,1,91
+Technical,Skills,1,81
+Graduate,Situational Judgement,0,93
+Executive,Personality,1,94
+Graduate,Cognitive,1,97
+Entry,Skills,0,84
+Graduate,Situational Judgement,1,55
+Managerial,Situational Judgement,1,91
+Technical,Cognitive,1,62
+Graduate,Situational Judgement,1,59
+Graduate,Situational Judgement,0,69
+Executive,Personality,1,76
+Entry,Skills,0,84
+Graduate,Situational Judgement,1,46
+Professional,Cognitive,1,77
+Technical,Skills,1,80
+Graduate,Cognitive,1,81
+Technical,Cognitive,0,66
+Entry,Situational Judgement,1,86
+Entry,Personality,0,48
+Executive,Skills,1,56
+Executive,Skills,1,72
+Executive,Personality,0,67
+Technical,Cognitive,1,60
+Entry,Cognitive,0,72
+Entry,Personality,0,74
+Graduate,Cognitive,1,90
+Professional,Situational Judgement,0,84
+Executive,Personality,0,79
+Technical,Skills,0,70
+Professional,Situational Judgement,0,77
+Professional,Cognitive,1,70
+Graduate,Situational Judgement,0,91
+Executive,Personality,0,94
+Graduate,Cognitive,0,85
+Graduate,Cognitive,0,86
+Entry,Personality,1,70
+Executive,Personality,1,71
+Technical,Cognitive,1,46
+Managerial,Situational Judgement,1,78
+Graduate,Cognitive,1,77
+Graduate,Cognitive,1,74
+Entry,Situational Judgement,0,50
+Technical,Cognitive,1,36
+Graduate,Cognitive,1,86
+Graduate,Situational Judgement,1,59
+Technical,Skills,0,80
+Technical,Cognitive,1,98
+Entry,Personality,0,85
+Managerial,Situational Judgement,1,66
+Professional,Skills,0,85
+Graduate,Cognitive,1,75
+Executive,Personality,1,67
+Executive,Personality,1,89
+Managerial,Personality,1,67
+Executive,Personality,0,82
+Graduate,Situational Judgement,0,71
+Graduate,Cognitive,1,85
+Graduate,Situational Judgement,1,65
+Executive,Personality,1,73
+Technical,Cognitive,1,60
+Executive,Personality,0,100
+Entry,Situational Judgement,1,63
+Graduate,Cognitive,0,80
+Entry,Situational Judgement,1,82
+Professional,Skills,1,59
+Managerial,Skills,1,77
+Executive,Personality,0,84
+Professional,Personality,0,72
+Managerial,Personality,0,74
+Technical,Cognitive,0,83
+Professional,Skills,0,46
+Executive,Personality,0,90
+Graduate,Cognitive,0,75
+Executive,Personality,1,66
+Technical,Cognitive,0,92
+Executive,Personality,0,73
+Entry,Situational Judgement,0,65
+Professional,Personality,0,65
+Graduate,Situational Judgement,1,69
+Graduate,Situational Judgement,0,43
+Graduate,Situational Judgement,1,68
+Technical,Skills,0,95
+Professional,Situational Judgement,0,71
+Professional,Cognitive,1,65
+Graduate,Situational Judgement,1,90
+Professional,Personality,1,67
+Managerial,Skills,1,79
+Entry,Personality,1,80
+Graduate,Cognitive,0,93
+Executive,Skills,0,59
+Executive,Personality,0,74
+Entry,Situational Judgement,1,50
+Executive,Personality,1,67
+Technical,Cognitive,1,86
+Executive,Personality,1,76
+Technical,Skills,0,79
+Managerial,Skills,0,87
+Graduate,Cognitive,0,69
+Graduate,Situational Judgement,0,79
+Executive,Personality,1,96
+Technical,Cognitive,1,78
+Technical,Cognitive,1,55
+Entry,Personality,1,79
+Graduate,Cognitive,1,82
+Technical,Skills,1,76
+Graduate,Cognitive,1,90
+Entry,Personality,1,58
+Managerial,Skills,0,67
+Managerial,Situational Judgement,0,59
+Professional,Personality,1,69
+Entry,Skills,0,63
+Entry,Personality,0,78
+Entry,Situational Judgement,1,75
+Graduate,Situational Judgement,0,53
+Graduate,Cognitive,0,78
+Executive,Personality,0,65
+Managerial,Personality,1,67
+Technical,Cognitive,1,77
+Entry,Situational Judgement,0,71
+Entry,Personality,0,76
+Executive,Personality,1,62
+Technical,Cognitive,1,80
+Entry,Skills,1,79
+Managerial,Skills,0,53
+Managerial,Personality,0,87
+Managerial,Situational Judgement,1,58
+Technical,Skills,0,74
+Technical,Skills,1,86
+Technical,Cognitive,0,100
+Professional,Personality,1,100
+Graduate,Cognitive,1,92
+Entry,Situational Judgement,1,75
+Professional,Skills,0,69
+Professional,Situational Judgement,0,51
+Graduate,Situational Judgement,1,64
+Managerial,Personality,0,72
+Managerial,Personality,1,83
+Graduate,Cognitive,1,88
+Managerial,Situational Judgement,0,67
+Executive,Personality,1,93
+Professional,Personality,1,58
+Professional,Situational Judgement,1,63
+Entry,Cognitive,1,77
+Executive,Personality,1,67
+Technical,Skills,1,73
+Graduate,Cognitive,0,91
+Professional,Situational Judgement,1,78
+Professional,Skills,1,55
+Entry,Personality,0,100
+Managerial,Personality,0,76
+Managerial,Situational Judgement,0,68
+Technical,Skills,1,73
+Managerial,Personality,1,72
+Entry,Situational Judgement,1,62
+Graduate,Cognitive,1,59
+Executive,Personality,1,86
+Technical,Cognitive,0,70
+Managerial,Personality,0,76
+Entry,Personality,1,74
+Graduate,Situational Judgement,0,71
+Executive,Personality,1,98
+Executive,Personality,0,84
+Managerial,Personality,1,83
+Professional,Personality,1,94
+Managerial,Skills,0,54
+Technical,Skills,1,72
+Entry,Cognitive,1,82
+Professional,Situational Judgement,0,58
+Graduate,Cognitive,1,72
+Professional,Personality,0,76
+Professional,Situational Judgement,1,58
+Technical,Skills,1,96
+Entry,Skills,0,92
+Executive,Skills,1,83
+Professional,Situational Judgement,1,65
+Technical,Skills,1,86
+Entry,Skills,1,72
+Executive,Skills,1,77
+Entry,Situational Judgement,0,82
+Professional,Personality,0,69
+Managerial,Personality,1,62
+Technical,Skills,1,79
+Managerial,Skills,0,54
+Graduate,Situational Judgement,0,73
+Managerial,Skills,0,71
+Technical,Skills,0,80
+Graduate,Cognitive,0,69
+Professional,Personality,1,68
+Professional,Personality,0,31
+Executive,Skills,0,62
+Managerial,Skills,0,57
+Technical,Skills,1,89
+Executive,Personality,1,47
+Executive,Skills,0,53
+Graduate,Cognitive,0,68
+Entry,Skills,1,60
+Technical,Skills,0,79
+Graduate,Cognitive,1,75
+Managerial,Personality,0,97
+Executive,Personality,0,83
+Entry,Personality,0,75
+Graduate,Cognitive,1,79
+Professional,Situational Judgement,1,68
+Executive,Personality,1,64
+Graduate,Cognitive,1,59
+Professional,Personality,1,81
+Entry,Cognitive,1,48
+Executive,Skills,0,58
+Entry,Cognitive,0,67
+Professional,Personality,0,88
+Entry,Personality,0,62
+Executive,Personality,1,82
+Managerial,Personality,0,66
+Executive,Personality,1,74
+Technical,Skills,1,90
+Entry,Skills,0,76
+Professional,Skills,0,78
+Technical,Skills,1,94
+Executive,Personality,1,75
+Managerial,Personality,0,67
+Entry,Personality,0,63
+Entry,Personality,0,88
+Professional,Skills,1,63
+Graduate,Cognitive,1,77
+Managerial,Situational Judgement,0,77
+Entry,Personality,0,78
+Executive,Skills,1,61
+Entry,Situational Judgement,0,95
+Professional,Personality,0,80
+Technical,Skills,1,76
+Managerial,Situational Judgement,0,84
+Executive,Skills,1,41
+Technical,Skills,0,67
+Professional,Personality,1,69
+Professional,Cognitive,1,82
+Managerial,Personality,1,68
+Graduate,Cognitive,0,75
+Technical,Cognitive,1,82
+Entry,Cognitive,0,22
+Graduate,Cognitive,1,100
+Entry,Skills,1,71
+Executive,Personality,0,79
+Graduate,Cognitive,0,78
+Managerial,Personality,1,70
+Executive,Personality,0,60
+Technical,Cognitive,0,79
+Professional,Skills,0,56
+Technical,Skills,1,86
+Technical,Skills,0,80
+Technical,Skills,0,88
+Managerial,Personality,1,71
+Professional,Situational Judgement,0,100
+Executive,Personality,1,63
+Entry,Cognitive,0,57
+Professional,Cognitive,0,73
+Managerial,Skills,0,55
+Executive,Skills,0,87
+Technical,Skills,0,72
+Technical,Skills,0,66
+Managerial,Personality,0,82
+Graduate,Situational Judgement,0,69
+Entry,Skills,1,79
+Technical,Skills,1,82
+Managerial,Situational Judgement,1,47
+Entry,Situational Judgement,1,78
+Graduate,Situational Judgement,0,61
+Executive,Personality,0,50
+Executive,Personality,1,83
+Professional,Skills,1,44
+Technical,Skills,0,82
+Professional,Situational Judgement,1,79
+Graduate,Cognitive,1,61
+Technical,Skills,1,88
+Entry,Cognitive,0,89
+Professional,Personality,0,69
+Entry,Personality,1,81
+Professional,Personality,1,69
+Graduate,Situational Judgement,0,82
+Entry,Personality,0,87
+Graduate,Cognitive,1,61
+Executive,Skills,1,86
+Entry,Skills,1,55
+Technical,Skills,1,82
+Technical,Skills,0,91
+Professional,Cognitive,0,75
+Technical,Cognitive,1,80
+Managerial,Skills,1,96
+Managerial,Personality,1,81
+Professional,Cognitive,1,60
+Managerial,Skills,0,32
+Entry,Cognitive,0,61
+Technical,Skills,1,76
+Professional,Personality,0,76
+Entry,Situational Judgement,0,52
+Entry,Cognitive,1,55
+Entry,Personality,0,69
+Executive,Personality,1,99
+Graduate,Cognitive,1,77
+Technical,Skills,1,96
+Entry,Situational Judgement,0,59
+Managerial,Situational Judgement,0,72
+Managerial,Personality,0,70
+Graduate,Cognitive,1,83
+Managerial,Situational Judgement,1,65
+Managerial,Skills,0,59
+Professional,Situational Judgement,1,75
+Entry,Skills,1,70
+Graduate,Cognitive,0,93
+Entry,Cognitive,1,85
+Graduate,Situational Judgement,0,67
+Executive,Personality,1,80
+Graduate,Cognitive,1,68
+Professional,Personality,0,74
+Professional,Personality,1,61
+Professional,Personality,0,93
+Professional,Personality,1,54
+Entry,Situational Judgement,0,63
+Entry,Cognitive,0,79
+Managerial,Personality,0,57
+Managerial,Personality,1,63
+Graduate,Cognitive,1,81
+Graduate,Situational Judgement,0,67
+Entry,Personality,1,71
+Technical,Skills,1,87
+Technical,Cognitive,1,53
+Professional,Personality,0,72
+Professional,Skills,0,74
+Executive,Skills,1,77
+Graduate,Cognitive,0,76
+Graduate,Cognitive,1,78
+Technical,Cognitive,1,62
+Executive,Personality,0,76
+Entry,Personality,0,57
+Executive,Personality,0,93
+Entry,Cognitive,1,61
+Executive,Personality,0,83
+Executive,Personality,0,78
+Graduate,Cognitive,1,84
+Managerial,Situational Judgement,0,81
+Managerial,Situational Judgement,0,76
+Professional,Cognitive,1,67
+Graduate,Situational Judgement,0,75
+Managerial,Personality,1,54
+Technical,Skills,1,84
+Entry,Situational Judgement,1,61
+Graduate,Situational Judgement,1,77
+Managerial,Situational Judgement,0,71
+Executive,Skills,0,52
+Entry,Cognitive,0,56
+Entry,Situational Judgement,1,60
+Graduate,Cognitive,1,63
+Technical,Skills,1,90
+Professional,Personality,1,99
+Technical,Skills,1,83
+Graduate,Cognitive,0,62
+Managerial,Situational Judgement,1,65
+Entry,Cognitive,0,68
+Executive,Personality,1,85
+Technical,Skills,1,91
+Professional,Cognitive,0,70
+Entry,Personality,1,93
+Professional,Personality,0,82
+Graduate,Cognitive,1,79
+Executive,Skills,1,57
+Executive,Skills,1,52
+Entry,Cognitive,0,74
+Entry,Cognitive,1,71
+Technical,Skills,1,92
+Professional,Situational Judgement,1,50
+Executive,Personality,1,67
+Executive,Personality,1,82
+Entry,Skills,0,98
+Graduate,Cognitive,1,72
+Executive,Personality,1,52
+Technical,Cognitive,0,71
+Graduate,Cognitive,1,84
+Graduate,Cognitive,1,85
+Graduate,Cognitive,1,89
+Entry,Personality,0,71
+Entry,Skills,1,74
+Executive,Personality,1,91
+Managerial,Skills,0,73
+Technical,Cognitive,0,66
+Entry,Situational Judgement,1,58
+Managerial,Personality,0,80
+Executive,Personality,1,70
+Managerial,Situational Judgement,0,100
+Executive,Personality,0,94
+Entry,Cognitive,0,81
+Executive,Personality,0,92
+Professional,Situational Judgement,0,100
+Professional,Situational Judgement,0,79
+Professional,Situational Judgement,1,90
+Managerial,Personality,1,76
+Entry,Personality,1,66
+Professional,Cognitive,1,41
+Executive,Personality,0,91
+Managerial,Situational Judgement,0,94
+Technical,Skills,1,81
+Entry,Skills,1,56
+Entry,Cognitive,0,96
+Managerial,Situational Judgement,0,63
+Technical,Skills,1,70
+Professional,Situational Judgement,1,100
+Professional,Situational Judgement,0,52
+Technical,Skills,1,84
+Managerial,Personality,0,71
+Graduate,Cognitive,1,89
+Professional,Situational Judgement,1,39
+Graduate,Cognitive,1,67
+Professional,Cognitive,0,86
+Executive,Personality,1,61
+Executive,Personality,1,62
+Technical,Skills,1,80
+Executive,Personality,1,85
+Technical,Skills,1,72
+Graduate,Situational Judgement,0,76
+Managerial,Skills,1,74
+Graduate,Situational Judgement,0,66
+Executive,Personality,0,58
+Managerial,Personality,1,78
+Professional,Cognitive,1,88
+Executive,Personality,1,56
+Executive,Personality,0,100
+Entry,Situational Judgement,0,93
+Managerial,Personality,1,61
+Professional,Personality,0,46
+Entry,Personality,1,62
+Professional,Skills,0,66
+Managerial,Situational Judgement,0,82
+Managerial,Skills,1,71
+Graduate,Situational Judgement,0,97
+Graduate,Situational Judgement,1,68
+Graduate,Cognitive,0,94
+Graduate,Cognitive,0,80
+Technical,Skills,1,81
+Managerial,Personality,1,96
+Executive,Personality,0,87
+Technical,Skills,1,66
+Technical,Cognitive,0,77
+Executive,Personality,1,68
+Technical,Skills,0,67
+Managerial,Personality,1,88
+Professional,Personality,0,83
+Graduate,Cognitive,1,82
+Technical,Cognitive,1,79
+Managerial,Personality,1,70
+Executive,Personality,1,67
+Executive,Personality,0,75
+Technical,Skills,0,95
+Graduate,Cognitive,1,90
+Executive,Personality,1,90
+Entry,Cognitive,0,44
+Managerial,Situational Judgement,1,93
+Managerial,Situational Judgement,1,74
+Managerial,Personality,0,64
+Entry,Situational Judgement,0,46
+Graduate,Cognitive,1,76
+Executive,Personality,1,82
+Graduate,Situational Judgement,0,88
+Managerial,Skills,0,90
+Executive,Personality,1,88
+Managerial,Situational Judgement,1,54
+Managerial,Personality,1,97
+Entry,Personality,0,43
+Entry,Situational Judgement,0,64
+Entry,Personality,0,47
+Entry,Situational Judgement,0,28
+Technical,Skills,1,82
+Graduate,Cognitive,0,78
+Executive,Personality,1,71
+Entry,Cognitive,0,85
+Entry,Situational Judgement,0,73
+Entry,Cognitive,0,56
+Technical,Skills,0,81
+Managerial,Situational Judgement,1,93
+Entry,Cognitive,0,61
+Graduate,Cognitive,1,78
+Technical,Skills,1,76
+Technical,Skills,1,93
+Professional,Skills,1,67
+Executive,Personality,1,68
+Technical,Skills,0,95
+Graduate,Cognitive,0,86
+Managerial,Situational Judgement,1,67
+Managerial,Personality,1,82
+Professional,Skills,0,93
+Executive,Personality,1,79
+Professional,Situational Judgement,0,52
+Executive,Personality,1,71
+Managerial,Personality,0,67
+Technical,Cognitive,0,63
+Graduate,Situational Judgement,1,72
+Graduate,Cognitive,0,88
+Professional,Skills,0,68
+Graduate,Cognitive,1,100
+Technical,Cognitive,1,62
+Technical,Skills,1,86
+Managerial,Skills,1,59
+Technical,Skills,1,74
+Professional,Cognitive,0,71
+Graduate,Cognitive,1,74
+Entry,Situational Judgement,1,84
+Technical,Cognitive,1,81
+Graduate,Cognitive,1,83
+Professional,Skills,1,72
+Professional,Personality,0,70
+Entry,Skills,0,77
+Professional,Situational Judgement,0,67
+Entry,Skills,0,92
+Technical,Skills,1,91
+Entry,Situational Judgement,0,81
+Managerial,Personality,0,65
+Managerial,Skills,1,98
+Executive,Personality,0,100
+Graduate,Cognitive,0,86
+Technical,Skills,1,85
+Graduate,Cognitive,1,78
+Technical,Skills,0,80
+Technical,Skills,0,69
+Graduate,Cognitive,1,97
+Managerial,Situational Judgement,0,65
+Professional,Cognitive,0,86
+Entry,Personality,0,89
+Graduate,Situational Judgement,0,65
+Executive,Personality,1,86
+Executive,Personality,1,97
+Technical,Skills,1,88
+Entry,Skills,0,64
+Graduate,Cognitive,1,77
+Managerial,Personality,0,91
+Professional,Skills,0,71
+Professional,Skills,1,54
+Graduate,Cognitive,1,82
+Executive,Skills,1,52
+Technical,Cognitive,1,68
+Executive,Personality,1,100
+Managerial,Skills,0,96
+Entry,Situational Judgement,0,72
+Graduate,Cognitive,0,88
+Professional,Skills,1,59
+Technical,Skills,1,84
+Graduate,Situational Judgement,0,68
+Technical,Skills,1,72
+Graduate,Cognitive,1,84
+Professional,Cognitive,1,81
+Executive,Personality,0,74
+Managerial,Personality,0,72
+Entry,Personality,1,67
+Executive,Personality,1,98
+Professional,Skills,1,75
+Executive,Personality,1,60
+Entry,Skills,1,52
+Technical,Skills,1,85
+Technical,Skills,1,78
+Graduate,Situational Judgement,1,76
+Graduate,Cognitive,1,97
+Managerial,Personality,0,73
+Graduate,Situational Judgement,1,85
+Technical,Skills,1,68
+Managerial,Situational Judgement,1,77
+Technical,Skills,1,80
+Technical,Skills,1,85
+Graduate,Cognitive,1,80
+Managerial,Situational Judgement,1,62
+Professional,Personality,1,100
+Managerial,Personality,0,73
+Executive,Personality,1,47
+Entry,Personality,1,90
+Technical,Skills,1,82
+Graduate,Cognitive,1,79
+Professional,Situational Judgement,0,81
+Graduate,Cognitive,1,95
+Professional,Cognitive,1,48
+Technical,Skills,0,74
+Technical,Cognitive,1,74
+Professional,Cognitive,0,65
+Entry,Personality,0,43
+Technical,Skills,0,77
+Executive,Personality,0,72
+Entry,Situational Judgement,0,78
+Managerial,Personality,1,64
+Graduate,Cognitive,0,61
+Technical,Skills,0,86
+Professional,Cognitive,1,75
+Entry,Cognitive,0,55
+Technical,Skills,1,83
+Executive,Skills,0,32
+Graduate,Situational Judgement,1,84
+Executive,Personality,1,74
+Managerial,Personality,1,83
+Entry,Personality,0,89
+Professional,Skills,0,70
+Professional,Personality,0,100
+Entry,Situational Judgement,0,79
+Technical,Cognitive,1,80
+Technical,Skills,1,78
+Managerial,Personality,1,99
+Entry,Situational Judgement,1,77
+Entry,Cognitive,0,56
+Technical,Skills,0,85
+Managerial,Situational Judgement,0,87
+Entry,Cognitive,1,47
+Entry,Skills,1,74
+Professional,Personality,1,79
+Graduate,Situational Judgement,1,54
+Entry,Skills,1,45
+Professional,Situational Judgement,0,53
+Technical,Skills,1,83
+Entry,Cognitive,0,68
+Entry,Cognitive,0,67
+Managerial,Situational Judgement,1,68
+Managerial,Personality,1,86
+Graduate,Cognitive,0,54
+Graduate,Situational Judgement,0,83
+Graduate,Cognitive,1,76
+Technical,Skills,1,83
+Executive,Personality,1,75
+Professional,Personality,1,50
+Graduate,Cognitive,0,71
+Graduate,Situational Judgement,0,68
+Professional,Skills,0,74
+Entry,Situational Judgement,1,53
+Entry,Situational Judgement,1,28
+Entry,Personality,0,52
+Professional,Personality,1,88
+Entry,Situational Judgement,0,61
+Technical,Cognitive,1,61
+Entry,Situational Judgement,0,72
+Professional,Skills,0,63
+Executive,Personality,0,61
+Graduate,Cognitive,0,78
+Entry,Situational Judgement,1,85
+Technical,Skills,0,91
+Technical,Skills,1,73
+Entry,Skills,1,34
+Entry,Skills,0,81
+Technical,Skills,1,69
+Professional,Personality,0,65
+Entry,Cognitive,1,66
+Professional,Situational Judgement,1,52
+Entry,Skills,0,70
+Executive,Personality,1,70
+Professional,Cognitive,1,69
+Executive,Skills,1,71
+Managerial,Personality,0,89
+Graduate,Cognitive,0,55
+Managerial,Personality,0,79
+Graduate,Cognitive,1,83
+Technical,Skills,1,71
+Graduate,Cognitive,1,77
+Graduate,Cognitive,1,91
+Executive,Skills,0,83
+Technical,Skills,1,81
+Technical,Cognitive,1,97
+Graduate,Situational Judgement,1,63
+Managerial,Personality,0,65
+Managerial,Personality,1,95
+Managerial,Personality,1,75
+Executive,Personality,0,80
+Managerial,Personality,1,74
+Executive,Personality,1,80
+Entry,Situational Judgement,0,64
+Entry,Situational Judgement,1,82
+Professional,Skills,0,49
+Graduate,Situational Judgement,1,78
+Technical,Skills,1,86
+Technical,Skills,0,85
+Technical,Skills,0,80
+Executive,Personality,0,77
+Executive,Personality,1,77
+Graduate,Situational Judgement,1,61
+Executive,Personality,0,80
+Managerial,Personality,0,85
+Technical,Skills,0,73
+Executive,Personality,0,94
+Executive,Personality,0,86
+Professional,Skills,0,72
+Managerial,Skills,1,66
+Professional,Skills,0,51
+Managerial,Situational Judgement,0,93
+Managerial,Situational Judgement,1,56
+Technical,Skills,1,80
+Managerial,Skills,1,65
+Managerial,Personality,0,71
+Managerial,Personality,1,87
+Professional,Situational Judgement,0,91
+Technical,Cognitive,1,52
+Executive,Personality,1,78
+Executive,Personality,1,74
+Managerial,Personality,0,56
+Executive,Skills,1,65
+Graduate,Cognitive,1,87
+Graduate,Situational Judgement,0,82
+Managerial,Skills,0,68
+Managerial,Personality,0,57
+Entry,Situational Judgement,0,45
+Graduate,Cognitive,0,98
+Managerial,Personality,1,71
+Managerial,Skills,0,86
+Graduate,Situational Judgement,0,78
+Technical,Cognitive,0,66
+Executive,Personality,0,73
+Graduate,Cognitive,1,82
+Professional,Skills,0,97
+Executive,Personality,1,79
+Executive,Personality,1,88
+Technical,Skills,1,91
+Entry,Situational Judgement,1,69
+Professional,Personality,1,50
+Managerial,Personality,1,89
+Managerial,Situational Judgement,1,67
+Professional,Skills,0,76
+Entry,Cognitive,1,82
+Graduate,Situational Judgement,1,95
+Technical,Skills,1,83
+Managerial,Personality,1,56
+Technical,Cognitive,0,68
+Technical,Skills,0,84
+Graduate,Situational Judgement,1,40
+Professional,Situational Judgement,1,54
+Managerial,Personality,1,86
+Managerial,Situational Judgement,0,96
+Managerial,Personality,1,61
+Professional,Skills,0,85
+Entry,Situational Judgement,1,79
+Managerial,Skills,0,42
+Technical,Skills,1,67
+Technical,Skills,1,74
+Professional,Skills,1,91
+Graduate,Cognitive,1,85
+Professional,Personality,0,78
+Executive,Personality,1,63
+Professional,Situational Judgement,1,82
+Managerial,Personality,1,71
+Technical,Skills,0,78
+Technical,Skills,1,79
+Entry,Cognitive,0,61
+Entry,Personality,1,90
+Managerial,Personality,1,92
+Executive,Personality,1,73
+Executive,Personality,1,74
+Executive,Personality,1,76
+Technical,Skills,0,88
+Graduate,Cognitive,1,79
+Managerial,Personality,0,73
+Technical,Skills,0,85
+Graduate,Cognitive,1,84
+Executive,Personality,0,99
+Professional,Skills,1,56
+Managerial,Situational Judgement,0,61
+Managerial,Personality,1,80
+Managerial,Personality,1,73
+Entry,Personality,0,56
+Professional,Situational Judgement,1,59
+Managerial,Personality,1,76
+Professional,Skills,0,58
+Managerial,Situational Judgement,0,65
+Technical,Skills,1,83
+Entry,Cognitive,0,62
+Entry,Cognitive,1,59
+Executive,Personality,1,74
+Technical,Skills,1,89
+Entry,Situational Judgement,0,74
+Managerial,Personality,1,94
+Graduate,Situational Judgement,0,82
+Executive,Skills,0,89
+Professional,Skills,1,78
+Managerial,Personality,0,86
+Technical,Skills,1,76
+Professional,Skills,1,78
+Technical,Skills,1,100
+Executive,Skills,0,48
+Graduate,Situational Judgement,1,70
+Professional,Situational Judgement,1,79
+Executive,Personality,1,83
+Professional,Situational Judgement,1,94
+Graduate,Cognitive,1,92
+Executive,Personality,1,66
+Managerial,Personality,0,56
+Managerial,Personality,0,76
+Executive,Personality,0,67
+Executive,Personality,0,67
+Technical,Skills,1,81
+Executive,Skills,0,72
+Graduate,Cognitive,0,80
+Graduate,Cognitive,1,75
+Professional,Cognitive,0,68
+Managerial,Situational Judgement,0,78
+Technical,Skills,1,85
+Managerial,Personality,1,65
+Managerial,Personality,0,83
+Technical,Skills,1,82
+Executive,Personality,1,77
+Technical,Skills,0,94
+Professional,Cognitive,0,49
+Managerial,Personality,0,74
+Entry,Personality,1,72
+Managerial,Personality,0,84
+Executive,Skills,1,54
+Graduate,Cognitive,1,73
+Technical,Skills,1,97
+Professional,Cognitive,1,94
+Technical,Skills,1,85
+Graduate,Cognitive,0,73
+Executive,Personality,0,59
+Entry,Skills,0,98
+Executive,Personality,1,71
+Technical,Cognitive,1,59
+Professional,Skills,0,83
+Professional,Situational Judgement,1,97
+Entry,Skills,0,94
+Executive,Personality,1,85
+Professional,Cognitive,1,77
+Entry,Situational Judgement,0,93
+Graduate,Situational Judgement,0,68
+Professional,Personality,0,69
+Managerial,Skills,0,72
+Managerial,Personality,0,75
+Managerial,Personality,1,100
+Managerial,Situational Judgement,0,88
+Executive,Personality,0,71
+Executive,Personality,1,81
+Managerial,Personality,1,80
+Executive,Personality,0,76
+Graduate,Situational Judgement,1,59
+Technical,Cognitive,0,64
+Professional,Situational Judgement,1,47
+Managerial,Personality,0,59
+Graduate,Cognitive,1,63
+Executive,Skills,1,96
+Managerial,Skills,1,65
+Professional,Situational Judgement,1,79
+Executive,Personality,0,75
+Managerial,Situational Judgement,1,67
+Professional,Personality,0,75
+Executive,Personality,1,59
+Technical,Skills,1,75
+Managerial,Personality,1,72
+Executive,Skills,1,51
+Executive,Personality,1,62
+Technical,Cognitive,0,68
+Technical,Skills,0,80
+Managerial,Situational Judgement,1,91
+Graduate,Situational Judgement,1,100
+Executive,Personality,0,75
+Professional,Skills,1,77
+Professional,Cognitive,0,68
+Technical,Skills,0,79
+Executive,Personality,0,85
+Executive,Personality,0,64
+Entry,Cognitive,1,79
+Technical,Skills,1,84
+Graduate,Cognitive,1,100
+Professional,Cognitive,1,82
+Executive,Personality,0,60
+Graduate,Cognitive,0,82
+Graduate,Situational Judgement,0,65
+Managerial,Situational Judgement,1,64
+Technical,Skills,0,73
+Technical,Skills,0,76
+Entry,Skills,1,56
+Technical,Skills,0,86
+Graduate,Situational Judgement,0,55
+Managerial,Skills,0,70
+Managerial,Personality,1,78
+Executive,Personality,0,78
+Technical,Skills,1,98
+Entry,Skills,0,67
+Technical,Skills,1,82
+Executive,Personality,0,73
+Managerial,Personality,1,76
+Managerial,Personality,0,98
+Entry,Situational Judgement,0,61
+Managerial,Personality,0,78
+Entry,Personality,1,67
+Technical,Cognitive,0,67
+Professional,Skills,1,55
+Professional,Cognitive,1,48
+Managerial,Skills,1,76
+Entry,Personality,1,58
+Executive,Personality,1,61
+Professional,Cognitive,1,64
+Graduate,Cognitive,1,82
+Technical,Skills,1,74
+Professional,Skills,1,73
+Professional,Cognitive,0,72
+Professional,Skills,1,82
+Managerial,Personality,1,94
+Entry,Situational Judgement,0,69
+Executive,Personality,0,71
+Managerial,Situational Judgement,1,88
+Technical,Skills,0,75
+Graduate,Cognitive,1,76
+Entry,Cognitive,1,94
+Technical,Skills,1,73
+Graduate,Situational Judgement,1,56
+Professional,Situational Judgement,1,79
+Professional,Personality,0,56
+Managerial,Personality,1,85
+Technical,Cognitive,1,85
+Entry,Situational Judgement,0,66
+Technical,Skills,0,87
+Managerial,Situational Judgement,0,73
+Entry,Cognitive,1,74
+Entry,Skills,0,85
+Graduate,Cognitive,1,77
+Professional,Cognitive,0,86
+Executive,Personality,0,85
+Executive,Skills,0,87
+Entry,Cognitive,1,87
+Executive,Personality,1,91
+Managerial,Situational Judgement,1,52
+Technical,Cognitive,0,70
+Professional,Skills,1,60
+Technical,Skills,1,82
+Graduate,Cognitive,1,95
+Executive,Personality,0,68
+Managerial,Personality,1,59
+Entry,Personality,0,95
+Executive,Personality,1,52
+Entry,Cognitive,0,78
+Graduate,Situational Judgement,0,82
+Entry,Skills,0,39
+Professional,Personality,0,87
+Technical,Skills,1,78
+Managerial,Situational Judgement,1,89
+Managerial,Personality,1,98
+Executive,Skills,0,91
+Technical,Skills,1,85
+Entry,Skills,0,47
+Professional,Personality,1,64
+Managerial,Situational Judgement,1,71
+Executive,Skills,0,89
+Executive,Personality,1,69
+Managerial,Situational Judgement,1,64
+Technical,Cognitive,1,74
+Executive,Personality,0,80
+Managerial,Situational Judgement,1,69
+Technical,Cognitive,0,61
+Graduate,Cognitive,0,89
+Entry,Personality,0,62
+Executive,Skills,1,82
+Entry,Situational Judgement,1,46
+Entry,Personality,1,70
+Technical,Cognitive,0,69
+Executive,Personality,1,67
+Entry,Cognitive,1,92
+Professional,Skills,0,53
+Technical,Skills,1,68
+Technical,Skills,1,75
+Entry,Situational Judgement,0,47
+Executive,Personality,1,71
+Entry,Cognitive,1,54
+Professional,Personality,0,87
+Executive,Skills,0,56
+Technical,Skills,0,75
+Entry,Cognitive,1,72
+Managerial,Skills,0,67
+Graduate,Cognitive,1,76
+Graduate,Cognitive,1,65
+Entry,Cognitive,0,75
+Managerial,Skills,0,51
+Managerial,Personality,0,66
+Executive,Personality,0,95
+Graduate,Cognitive,0,78
+Technical,Skills,1,72
+Graduate,Cognitive,1,76
+Entry,Situational Judgement,0,64
+Graduate,Situational Judgement,0,64
+Graduate,Cognitive,1,70
+Managerial,Situational Judgement,0,44
+Managerial,Skills,1,94
+Executive,Skills,0,74
+Managerial,Skills,1,79
+Entry,Personality,1,63
+Managerial,Personality,1,87
+Technical,Skills,1,73
+Executive,Personality,0,77
+Professional,Personality,1,88
+Executive,Skills,0,83
+Professional,Personality,0,39
+Graduate,Situational Judgement,0,81
+Executive,Personality,1,80
+Professional,Personality,0,76
+Technical,Cognitive,0,72
+Professional,Situational Judgement,1,58
+Entry,Skills,1,55
+Technical,Cognitive,1,59
+Graduate,Situational Judgement,1,95
+Professional,Situational Judgement,0,50
+Technical,Cognitive,1,64
+Professional,Situational Judgement,1,74
+Technical,Skills,0,82
+Entry,Skills,0,61
+Executive,Personality,1,78
+Professional,Cognitive,0,93
+Managerial,Skills,1,76
+Managerial,Situational Judgement,1,72
+Entry,Skills,0,48
+Professional,Situational Judgement,1,93
+Professional,Skills,0,76
+Professional,Skills,0,57
+Technical,Cognitive,0,53
+Managerial,Situational Judgement,1,79
+Managerial,Personality,0,82
+Managerial,Personality,1,93
+Professional,Personality,1,86
+Entry,Situational Judgement,0,54
+Technical,Skills,1,71
+Technical,Skills,0,67
+Technical,Cognitive,0,72
+Technical,Cognitive,1,58
+Executive,Personality,1,99
+Executive,Skills,1,61
+Managerial,Situational Judgement,0,42
+Entry,Cognitive,1,56
+Managerial,Skills,1,73
+Professional,Personality,0,54
+Graduate,Cognitive,1,66
+Entry,Cognitive,1,66
+Managerial,Situational Judgement,1,67
+Technical,Cognitive,0,58
+Entry,Skills,1,73
+Graduate,Cognitive,0,100
+Technical,Skills,1,57
+Managerial,Situational Judgement,1,55
+Managerial,Situational Judgement,0,52
+Professional,Situational Judgement,1,54
+Entry,Personality,1,62
+Professional,Personality,0,62
+Managerial,Personality,0,74
+Professional,Skills,0,64
+Entry,Skills,0,72
+Entry,Personality,1,67
+Professional,Personality,1,60
+Technical,Cognitive,0,77
+Graduate,Cognitive,1,88
+Graduate,Situational Judgement,1,81
+Executive,Personality,1,89
+Managerial,Personality,1,98
+Professional,Personality,0,64
+Graduate,Cognitive,0,56
+Executive,Skills,1,32
+Managerial,Personality,1,69
+Managerial,Personality,0,90
+Professional,Situational Judgement,1,79
+Technical,Skills,0,72
+Executive,Personality,1,80
+Professional,Situational Judgement,1,76
+Managerial,Personality,0,84
+Professional,Skills,1,28
+Entry,Skills,0,76
+Managerial,Personality,1,86
+Managerial,Personality,0,93
+Entry,Personality,1,94
+Executive,Personality,0,100
+Executive,Personality,1,86
+Entry,Personality,1,76
+Graduate,Cognitive,0,75
+Technical,Skills,1,78
+Managerial,Personality,1,76
+Executive,Personality,1,79
+Entry,Skills,1,74
+Technical,Cognitive,1,59
+Professional,Situational Judgement,0,80
+Executive,Personality,1,58
+Graduate,Cognitive,1,74
+Entry,Cognitive,0,57
+Executive,Personality,0,66
+Managerial,Personality,0,58
+Entry,Skills,1,93
+Entry,Skills,1,50
+Entry,Personality,1,72
+Executive,Personality,0,91
+Technical,Skills,1,83
+Professional,Skills,0,32
+Graduate,Cognitive,1,84
+Professional,Cognitive,0,54
+Technical,Skills,1,85
+Graduate,Cognitive,1,70
+Executive,Personality,0,71
+Managerial,Skills,0,68
+Professional,Cognitive,0,65
+Technical,Skills,1,70
+Professional,Skills,1,50
+Managerial,Personality,1,59
+Professional,Cognitive,0,75
+Entry,Skills,0,58
+Graduate,Cognitive,1,55
+Graduate,Cognitive,0,84
+Entry,Situational Judgement,0,40
+Professional,Situational Judgement,0,64
+Executive,Personality,1,65
+Graduate,Cognitive,1,92
+Professional,Skills,1,100
+Executive,Personality,1,85
+Technical,Skills,0,90
+Technical,Skills,1,91
+Graduate,Situational Judgement,0,84
+Executive,Personality,0,100
+Graduate,Cognitive,1,87
+Managerial,Situational Judgement,0,56
+Executive,Personality,0,76
+Technical,Cognitive,1,60
+Entry,Skills,0,100
+Professional,Cognitive,0,74
+Managerial,Personality,0,64
+Technical,Skills,0,74
+Entry,Skills,0,43
+Professional,Skills,0,52
+Entry,Skills,1,69
+Executive,Personality,1,95
+Professional,Personality,1,73
+Managerial,Personality,1,99
+Entry,Cognitive,0,69
+Entry,Personality,0,51
+Technical,Skills,1,88
+Professional,Skills,0,71
+Executive,Personality,1,75
+Technical,Skills,1,90
+Executive,Personality,1,62
+Executive,Personality,1,78
+Professional,Cognitive,0,86
+Entry,Situational Judgement,1,71
+Managerial,Personality,0,77
+Managerial,Situational Judgement,0,79
+Managerial,Personality,0,94
+Executive,Personality,1,58
+Executive,Skills,1,79
+Executive,Personality,0,100
+Entry,Skills,1,66
+Graduate,Situational Judgement,0,65
+Entry,Skills,1,69
+Professional,Personality,1,89
+Entry,Situational Judgement,1,61
+Managerial,Personality,0,67
+Graduate,Cognitive,1,76
+Entry,Cognitive,0,60
+Technical,Cognitive,1,64
+Entry,Skills,0,51
+Technical,Cognitive,0,73
+Managerial,Situational Judgement,0,69
+Professional,Situational Judgement,1,65
+Graduate,Situational Judgement,0,88
+Executive,Personality,1,88
+Technical,Skills,1,82
+Executive,Personality,1,81
+Managerial,Skills,1,71
+Technical,Cognitive,0,65
+Technical,Skills,1,77
+Executive,Personality,0,73
+Technical,Cognitive,0,54
+Professional,Situational Judgement,1,55
+Technical,Skills,1,85
+Executive,Personality,0,72
+Professional,Situational Judgement,1,64
+Executive,Personality,0,75
+Entry,Cognitive,0,71
+Entry,Personality,1,79
+Managerial,Personality,1,93
+Professional,Situational Judgement,1,66
+Graduate,Cognitive,1,91
+Technical,Cognitive,0,69
+Technical,Skills,1,94
+Graduate,Cognitive,1,56
+Executive,Personality,1,81
+Graduate,Cognitive,0,75
+Professional,Personality,1,86
+Executive,Personality,1,60
+Graduate,Cognitive,1,74
+Managerial,Situational Judgement,0,70
+Technical,Skills,1,82
+Executive,Personality,1,79
+Graduate,Cognitive,1,84
+Technical,Skills,0,98
+Entry,Situational Judgement,1,89
+Managerial,Situational Judgement,0,73
+Graduate,Cognitive,0,75
+Professional,Cognitive,0,87
+Managerial,Personality,0,100
+Technical,Skills,0,87
+Executive,Personality,0,63
+Graduate,Cognitive,1,87
+Entry,Skills,1,62
+Executive,Personality,1,70
+Technical,Skills,1,75
+Technical,Skills,0,86
+Executive,Skills,1,78
+Executive,Personality,1,89
+Managerial,Personality,1,65
+Executive,Personality,0,100
+Entry,Personality,1,49
+Managerial,Personality,1,78
+Entry,Cognitive,0,56
+Executive,Personality,0,65
+Graduate,Situational Judgement,1,66
+Managerial,Personality,1,75
+Graduate,Situational Judgement,0,81
+Graduate,Cognitive,1,72
+Executive,Personality,1,71
+Managerial,Skills,0,65
+Entry,Personality,0,76
+Graduate,Cognitive,0,86
+Graduate,Cognitive,1,74
+Technical,Skills,1,86
+Executive,Skills,1,86
+Technical,Skills,0,78
+Entry,Cognitive,0,78
+Executive,Personality,0,81
+Graduate,Cognitive,0,66
+Executive,Personality,0,100
+Entry,Situational Judgement,0,67
+Technical,Cognitive,1,46
+Professional,Cognitive,1,85
+Professional,Situational Judgement,1,63
+Executive,Personality,0,65
+Technical,Skills,1,90
+Managerial,Personality,1,62
+Executive,Personality,1,61
+Technical,Cognitive,0,66
+Graduate,Cognitive,1,71
+Graduate,Cognitive,0,74
+Professional,Situational Judgement,0,57
+Executive,Personality,0,89
+Professional,Personality,0,79
+Managerial,Situational Judgement,1,69
+Entry,Situational Judgement,1,69
+Executive,Skills,1,72
+Technical,Skills,1,81
+Managerial,Personality,1,75
+Managerial,Situational Judgement,0,46
+Executive,Personality,0,69
+Managerial,Personality,1,82
+Graduate,Cognitive,1,81
+Technical,Cognitive,1,79
+Executive,Skills,1,49
+Graduate,Cognitive,0,92
+Entry,Personality,0,74
+Graduate,Situational Judgement,1,62
+Executive,Personality,1,71
+Entry,Personality,0,64
+Executive,Personality,0,71
+Managerial,Situational Judgement,1,84
+Graduate,Cognitive,1,96
+Executive,Personality,1,76
+Graduate,Cognitive,1,73
+Managerial,Personality,0,88
+Graduate,Situational Judgement,1,85
+Technical,Skills,0,64
+Graduate,Situational Judgement,1,89
+Entry,Personality,1,82
+Executive,Personality,1,93
+Professional,Cognitive,0,75
+Technical,Skills,0,89
+Technical,Skills,0,88
+Professional,Personality,1,69
+Professional,Cognitive,1,50
+Managerial,Situational Judgement,0,52
+Entry,Skills,0,70
+Professional,Personality,0,62
+Technical,Skills,1,85
+Executive,Personality,0,85
+Professional,Skills,0,56
+Graduate,Cognitive,1,81
+Professional,Cognitive,1,54
+Executive,Personality,1,87
+Technical,Skills,1,85
+Technical,Skills,1,71
+Executive,Personality,1,88
+Technical,Cognitive,0,71
+Managerial,Situational Judgement,0,79
+Managerial,Situational Judgement,0,60
+Technical,Skills,1,83
+Managerial,Skills,0,46
+Professional,Skills,0,76
+Professional,Personality,1,58
+Executive,Personality,0,44
+Professional,Situational Judgement,0,78
+Entry,Personality,0,76
+Entry,Cognitive,0,31
+Professional,Cognitive,1,89
+Technical,Skills,1,90
+Professional,Situational Judgement,1,60
+Graduate,Cognitive,1,66
+Executive,Personality,0,77
+Managerial,Personality,1,60
+Executive,Skills,0,69
+Professional,Personality,1,58
+Executive,Personality,1,60
+Managerial,Personality,1,63
+Technical,Skills,1,93
+Managerial,Situational Judgement,0,81
+Executive,Personality,1,81
+Entry,Cognitive,1,93
+Entry,Cognitive,1,66
+Managerial,Skills,1,70
+Executive,Skills,0,58
+Entry,Situational Judgement,0,67
+Technical,Skills,1,83
+Entry,Situational Judgement,1,75
+Managerial,Situational Judgement,0,78
+Professional,Skills,1,47
+Entry,Personality,1,60
+Technical,Cognitive,1,59
+Executive,Personality,0,78
+Executive,Personality,0,76
+Entry,Personality,1,69
+Managerial,Personality,0,73
+Technical,Cognitive,1,79
+Managerial,Personality,1,69
+Entry,Situational Judgement,0,61
+Managerial,Personality,1,70
+Managerial,Situational Judgement,0,51
+Graduate,Situational Judgement,0,67
+Professional,Cognitive,1,78
+Professional,Cognitive,1,92
+Technical,Cognitive,1,71
+Technical,Skills,1,89
+Technical,Skills,0,91
+Executive,Skills,1,77
+Managerial,Skills,0,99
+Entry,Skills,1,47
+Managerial,Personality,1,68
+Technical,Skills,1,83
+Technical,Skills,0,76
+Professional,Personality,0,81
+Graduate,Cognitive,1,75
+Executive,Personality,1,93
+Professional,Skills,0,75
+Technical,Skills,0,86
+Managerial,Situational Judgement,1,79
+Professional,Skills,0,43
+Executive,Personality,1,83
+Professional,Skills,0,75
+Technical,Skills,1,79
+Graduate,Cognitive,0,64
+Professional,Skills,0,82
+Executive,Skills,0,56
+Technical,Skills,1,76
+Managerial,Personality,1,82
+Professional,Cognitive,0,81
+Managerial,Personality,1,90
+Professional,Situational Judgement,0,64
+Graduate,Cognitive,1,77
+Managerial,Skills,1,56
+Graduate,Situational Judgement,1,74
+Technical,Skills,0,61
+Managerial,Situational Judgement,0,69
+Technical,Cognitive,0,82
+Graduate,Situational Judgement,1,100
+Entry,Situational Judgement,0,74
+Managerial,Situational Judgement,1,58
+Technical,Cognitive,1,72
+Professional,Situational Judgement,0,80
+Technical,Cognitive,0,76
+Executive,Personality,1,68
+Entry,Cognitive,1,46
+Managerial,Personality,0,88
+Graduate,Cognitive,1,74
+Managerial,Personality,1,86
+Entry,Cognitive,0,34
+Technical,Skills,1,77
+Graduate,Cognitive,1,82
+Executive,Skills,0,78
+Graduate,Cognitive,0,87
+Professional,Personality,0,84
+Professional,Skills,1,72
+Professional,Skills,1,80
+Managerial,Situational Judgement,1,72
+Entry,Skills,0,70
+Professional,Personality,0,71
+Executive,Personality,0,88
+Entry,Situational Judgement,1,66
+Managerial,Personality,1,84
+Graduate,Cognitive,1,81
+Professional,Situational Judgement,1,85
+Managerial,Situational Judgement,1,48
+Managerial,Situational Judgement,0,80
+Professional,Cognitive,0,55
+Executive,Personality,0,82
+Managerial,Skills,1,60
+Professional,Cognitive,1,67
+Technical,Cognitive,1,69
+Executive,Personality,0,88
+Executive,Personality,1,68
+Technical,Skills,1,83
+Professional,Cognitive,1,82
+Graduate,Cognitive,0,71
+Professional,Personality,0,84
+Technical,Skills,1,75
+Technical,Skills,1,81
+Managerial,Situational Judgement,1,56
+Technical,Skills,1,70
+Entry,Cognitive,0,88
+Managerial,Situational Judgement,0,50
+Managerial,Personality,1,87
+Executive,Personality,0,72
+Managerial,Personality,0,70
+Graduate,Situational Judgement,1,63
+Executive,Personality,1,66
+Technical,Cognitive,0,83
+Technical,Skills,1,82
+Executive,Personality,0,79
+Graduate,Cognitive,1,83
+Entry,Situational Judgement,1,64
+Managerial,Skills,1,99
+Executive,Personality,1,98
+Executive,Personality,0,87
+Managerial,Situational Judgement,0,74
+Technical,Skills,0,83
+Managerial,Personality,1,82
+Executive,Personality,0,97
+Entry,Personality,0,67
+Graduate,Cognitive,1,69
+Professional,Situational Judgement,1,87
+Graduate,Cognitive,0,91
+Managerial,Situational Judgement,1,85
+Entry,Personality,0,63
+Technical,Skills,1,78
+Graduate,Cognitive,1,83
+Executive,Personality,1,47
+Managerial,Skills,1,100
+Technical,Skills,1,81
+Graduate,Situational Judgement,0,89
+Entry,Skills,0,79
+Managerial,Situational Judgement,1,56
+Managerial,Personality,1,77
+Managerial,Situational Judgement,1,64
+Technical,Skills,0,85
+Technical,Skills,1,93
+Executive,Personality,0,65
+Graduate,Cognitive,0,76
+Professional,Situational Judgement,1,57
+Graduate,Cognitive,1,81
+Executive,Personality,1,81
+Executive,Skills,0,75
+Executive,Personality,1,73
+Technical,Cognitive,0,96
+Technical,Skills,1,67
+Managerial,Personality,1,72
+Graduate,Cognitive,1,69
+Managerial,Personality,1,88
+Entry,Situational Judgement,0,53
+Managerial,Personality,1,87
+Professional,Personality,0,67
+Technical,Cognitive,0,61
+Technical,Cognitive,0,69
+Professional,Skills,1,63
+Graduate,Cognitive,1,94
+Managerial,Situational Judgement,0,76
+Graduate,Cognitive,1,66
+Professional,Cognitive,1,31
+Executive,Personality,1,78
+Technical,Skills,0,97
+Graduate,Situational Judgement,1,64
+Executive,Personality,1,90
+Graduate,Cognitive,1,73
+Managerial,Situational Judgement,1,65
+Managerial,Situational Judgement,0,58
+Graduate,Situational Judgement,1,82
+Managerial,Skills,1,58
+Professional,Personality,0,74
+Managerial,Skills,1,48
+Entry,Personality,0,79
+Professional,Personality,1,72
+Graduate,Cognitive,1,97
+Executive,Personality,0,38
+Managerial,Personality,1,85
+Professional,Cognitive,1,52
+Managerial,Personality,1,86
+Graduate,Cognitive,1,76
+Technical,Skills,1,90
+Technical,Cognitive,0,78
+Managerial,Personality,1,100
+Executive,Personality,1,83
+Professional,Skills,1,61
+Managerial,Situational Judgement,0,62
+Technical,Skills,1,76
+Technical,Skills,1,73
+Managerial,Skills,1,100
+Technical,Skills,0,84
+Graduate,Situational Judgement,0,77
+Graduate,Cognitive,1,70
+Executive,Personality,0,87
+Managerial,Personality,0,75
+Managerial,Personality,1,70
+Executive,Personality,1,64
+Executive,Personality,1,96
+Graduate,Situational Judgement,1,80
+Entry,Skills,1,57
+Technical,Skills,1,83
+Entry,Situational Judgement,0,57
+Entry,Cognitive,1,76
+Technical,Skills,0,86
+Executive,Personality,1,57
+Managerial,Skills,1,51
+Entry,Situational Judgement,1,35
+Managerial,Personality,1,55
+Professional,Situational Judgement,1,66
+Technical,Skills,1,68
+Entry,Skills,1,40
+Entry,Situational Judgement,1,77
+Graduate,Cognitive,0,92
+Graduate,Cognitive,0,80
+Executive,Personality,1,78
+Managerial,Skills,1,84
+Entry,Situational Judgement,0,55
+Graduate,Cognitive,1,81
+Technical,Cognitive,1,66
+Technical,Skills,1,75
+Graduate,Cognitive,1,91
+Graduate,Cognitive,1,68
+Executive,Skills,1,64
+Technical,Cognitive,0,54
+Technical,Cognitive,0,80
+Professional,Cognitive,0,61
+Executive,Personality,1,68
+Entry,Skills,1,64
+Executive,Personality,0,100
+Technical,Cognitive,1,83
+Managerial,Situational Judgement,1,66
+Graduate,Situational Judgement,1,70
+Graduate,Situational Judgement,1,87
+Professional,Skills,1,61
+Graduate,Cognitive,1,60
+Managerial,Personality,1,96
+Entry,Skills,0,64
+Graduate,Cognitive,1,79
+Technical,Cognitive,1,74
+Professional,Situational Judgement,0,49
+Graduate,Cognitive,0,63
+Professional,Personality,1,94
+Entry,Personality,0,78
+Professional,Situational Judgement,0,76
+Graduate,Situational Judgement,0,50
+Technical,Skills,1,76
+Entry,Skills,1,63
+Managerial,Personality,0,100
+Graduate,Situational Judgement,0,82
+Executive,Personality,0,97
+Technical,Skills,1,79
+Entry,Skills,0,85
+Graduate,Cognitive,0,82
+Professional,Skills,0,43
+Graduate,Cognitive,0,93
+Professional,Situational Judgement,0,66
+Professional,Personality,1,40
+Technical,Cognitive,1,90
+Graduate,Cognitive,0,83
+Executive,Personality,0,59
+Executive,Skills,1,74
+Technical,Skills,1,83
+Professional,Personality,0,58
+Professional,Cognitive,0,59
+Entry,Skills,1,51
+Executive,Personality,0,77
+Technical,Cognitive,1,69
+Graduate,Cognitive,1,94
+Entry,Situational Judgement,1,48
+Technical,Skills,1,67
+Technical,Skills,1,82
+Technical,Cognitive,0,100
+Professional,Cognitive,1,46
+Technical,Skills,1,96
+Managerial,Personality,1,89
+Professional,Cognitive,0,75
+Managerial,Personality,1,65
+Entry,Personality,0,56
+Technical,Skills,1,97
+Professional,Cognitive,1,86
+Technical,Skills,1,77
+Executive,Personality,1,93
+Technical,Skills,1,100
+Executive,Personality,1,90
+Graduate,Cognitive,0,78
+Graduate,Situational Judgement,1,82
+Professional,Situational Judgement,0,67
+Technical,Skills,1,86
+Executive,Personality,1,56
+Technical,Skills,0,77
+Professional,Cognitive,1,80
+Graduate,Cognitive,0,90
+Technical,Skills,0,76
+Executive,Personality,0,59
+Managerial,Situational Judgement,1,59
+Executive,Skills,1,51
+Technical,Skills,0,77
+Managerial,Skills,1,80
+Professional,Personality,0,69
+Managerial,Personality,1,81
+Managerial,Personality,0,72
+Professional,Situational Judgement,0,78
+Entry,Personality,1,56
+Entry,Skills,1,54
+Professional,Situational Judgement,1,74
+Professional,Cognitive,0,94
+Managerial,Situational Judgement,0,83
+Entry,Skills,1,75
+Professional,Cognitive,1,36
+Managerial,Personality,0,58
+Professional,Situational Judgement,0,57
+Technical,Skills,1,67
+Professional,Situational Judgement,1,48
+Technical,Cognitive,1,85
+Professional,Skills,1,100
+Entry,Personality,0,66
+Managerial,Skills,0,90
+Technical,Cognitive,0,59
+Professional,Skills,0,83
+Entry,Personality,0,84
+Professional,Skills,0,98
+Professional,Situational Judgement,1,63
+Graduate,Cognitive,1,95
+Professional,Personality,0,63
+Technical,Cognitive,1,49
+Managerial,Situational Judgement,1,50
+Graduate,Cognitive,1,95
+Entry,Skills,1,71
+Technical,Skills,0,78
+Graduate,Situational Judgement,0,91
+Technical,Cognitive,0,49
+Managerial,Personality,0,79
+Graduate,Situational Judgement,0,70
+Entry,Personality,1,41
+Graduate,Cognitive,1,87
+Technical,Skills,0,81
+Managerial,Personality,1,91
+Technical,Skills,1,69
+Managerial,Personality,1,71
+Entry,Situational Judgement,0,68
+Entry,Personality,0,63
+Professional,Skills,0,79
+Technical,Skills,0,80
+Professional,Personality,1,61
+Managerial,Personality,0,79
+Managerial,Situational Judgement,0,53
+Entry,Skills,0,64
+Entry,Personality,0,86
+Managerial,Personality,1,55
+Graduate,Situational Judgement,0,88
+Technical,Cognitive,0,62
+Executive,Personality,1,65
+Graduate,Situational Judgement,0,55
+Professional,Cognitive,0,72
+Graduate,Situational Judgement,1,53
+Entry,Situational Judgement,1,80
+Executive,Personality,1,77
+Graduate,Cognitive,1,79
+Technical,Skills,0,80
+Entry,Skills,0,53
+Managerial,Personality,1,74
+Technical,Skills,1,75
+Entry,Situational Judgement,1,52
+Entry,Situational Judgement,1,71
+Executive,Personality,1,82
+Professional,Situational Judgement,0,48
+Managerial,Personality,1,91
+Managerial,Skills,1,70
+Entry,Personality,0,53
+Managerial,Personality,0,70
+Graduate,Cognitive,1,95
+Managerial,Personality,1,65
+Graduate,Cognitive,1,78
+Executive,Skills,1,63
+Managerial,Situational Judgement,0,73
+Managerial,Skills,1,49
+Entry,Skills,0,78
+Entry,Situational Judgement,0,100
+Professional,Skills,1,57
+Managerial,Personality,1,73
+Executive,Skills,1,50
+Entry,Skills,0,64
+Professional,Cognitive,1,72
+Executive,Personality,1,100
+Professional,Skills,1,73
+Managerial,Skills,1,51
+Professional,Cognitive,0,67
+Managerial,Personality,1,92
+Entry,Skills,1,98
+Managerial,Skills,0,71
+Professional,Situational Judgement,1,80
+Managerial,Skills,1,100
+Technical,Cognitive,0,55
+Graduate,Cognitive,1,76
+Professional,Cognitive,0,91
+Technical,Cognitive,0,66
+Technical,Cognitive,0,52
+Executive,Personality,1,78
+Executive,Personality,0,70
+Managerial,Skills,1,80
+Executive,Personality,1,72
+Executive,Skills,0,69
+Managerial,Situational Judgement,0,93
+Technical,Skills,1,77
+Technical,Skills,1,77
+Technical,Skills,1,80
+Graduate,Cognitive,0,81
+Executive,Personality,0,92
+Entry,Skills,0,47
+Executive,Personality,1,78
+Professional,Cognitive,0,63
+Graduate,Cognitive,1,70
+Professional,Personality,0,49
+Graduate,Cognitive,1,76
+Entry,Cognitive,1,45
+Executive,Personality,0,66
+Graduate,Cognitive,0,96
+Managerial,Personality,1,80
+Managerial,Personality,1,57
+Entry,Situational Judgement,1,73
+Managerial,Personality,1,90
+Graduate,Cognitive,0,82
+Professional,Skills,1,61
+Technical,Skills,0,83
+Graduate,Cognitive,1,83
+Managerial,Personality,0,75
+Managerial,Skills,1,70
+Graduate,Cognitive,0,73
+Managerial,Personality,0,67
+Technical,Skills,1,91
+Entry,Personality,0,39
+Technical,Skills,0,73
+Managerial,Situational Judgement,0,59
+Professional,Cognitive,1,79
+Technical,Skills,0,82
+Technical,Skills,0,72
+Graduate,Situational Judgement,1,79
+Executive,Skills,0,100
+Executive,Personality,1,67
+Graduate,Situational Judgement,0,69
+Graduate,Situational Judgement,0,47
+Managerial,Personality,1,48
+Managerial,Situational Judgement,1,68
+Professional,Situational Judgement,1,86
+Professional,Cognitive,0,65
+Executive,Personality,1,91
+Managerial,Situational Judgement,1,50
+Entry,Personality,0,77
+Professional,Cognitive,1,55
+Managerial,Personality,1,64
+Managerial,Situational Judgement,1,68
+Executive,Skills,1,61
+Professional,Cognitive,0,66
+Technical,Skills,0,85
+Professional,Cognitive,1,62
+Professional,Situational Judgement,0,66
+Professional,Skills,1,73
+Entry,Situational Judgement,0,63
+Entry,Personality,0,56
+Technical,Cognitive,1,65
+Executive,Personality,1,83
+Managerial,Personality,1,98
+Professional,Cognitive,1,49
+Executive,Skills,1,71
+Technical,Cognitive,1,48
+Managerial,Personality,1,89
+Entry,Situational Judgement,0,53
+Professional,Skills,0,43
+Professional,Situational Judgement,1,53
+Professional,Skills,0,72
+Technical,Skills,1,94
+Professional,Cognitive,0,67
+Professional,Personality,1,82
+Executive,Personality,0,69
+Technical,Skills,1,79
+Entry,Skills,1,78
+Graduate,Cognitive,0,76
+Executive,Personality,1,88
+Managerial,Personality,1,71
+Managerial,Personality,1,78
+Managerial,Situational Judgement,1,84
+Technical,Cognitive,0,87
+Technical,Skills,0,84
+Managerial,Skills,0,77
+Graduate,Cognitive,0,74
+Managerial,Skills,0,62
+Managerial,Personality,1,67
+Managerial,Situational Judgement,1,77
+Executive,Personality,1,86
+Executive,Personality,0,70
+Executive,Personality,0,58
+Graduate,Situational Judgement,0,81
+Professional,Situational Judgement,1,39
+Entry,Personality,0,48
+Executive,Personality,0,70
+Graduate,Cognitive,0,83
+Professional,Personality,1,81
+Professional,Situational Judgement,1,85
+Professional,Cognitive,1,48
+Technical,Skills,0,76
+Professional,Personality,0,73
+Executive,Personality,1,78
+Executive,Personality,0,62
+Technical,Cognitive,1,67
+Managerial,Personality,1,64
+Entry,Personality,1,53
+Entry,Cognitive,0,88
+Executive,Personality,1,79
+Technical,Cognitive,0,58
+Technical,Skills,1,83
+Technical,Skills,0,79
+Executive,Skills,0,84
+Graduate,Situational Judgement,0,99
+Technical,Skills,0,86
+Entry,Situational Judgement,1,80
+Executive,Skills,0,68
+Entry,Cognitive,0,62
+Executive,Personality,0,64
+Executive,Personality,0,66
+Professional,Skills,0,84
+Entry,Personality,1,76
+Graduate,Cognitive,1,88
+Technical,Cognitive,0,52
+Entry,Cognitive,0,63
+Executive,Personality,0,68
+Graduate,Cognitive,1,56
+Executive,Personality,0,90
+Professional,Situational Judgement,0,64
+Executive,Personality,0,90
+Managerial,Personality,1,61
+Graduate,Cognitive,0,80
+Entry,Personality,0,74
+Entry,Cognitive,1,78
+Professional,Cognitive,0,93
+Graduate,Cognitive,1,81
+Graduate,Cognitive,0,71
+Entry,Skills,1,82
+Graduate,Cognitive,1,89
+Executive,Personality,0,85
+Entry,Situational Judgement,0,81
+Technical,Skills,1,78
+Entry,Cognitive,1,58
+Technical,Skills,1,76
+Executive,Personality,0,90
+Graduate,Cognitive,1,75
+Entry,Personality,1,52
+Technical,Cognitive,0,97
+Professional,Situational Judgement,0,62
+Executive,Skills,1,66
+Entry,Cognitive,1,58
+Entry,Personality,0,100
+Professional,Skills,0,67
+Professional,Personality,1,86
+Professional,Skills,1,80
+Entry,Personality,0,80
+Graduate,Cognitive,1,93
+Professional,Personality,1,53
+Executive,Personality,1,59
+Managerial,Personality,0,77
+Technical,Skills,1,85
+Technical,Cognitive,1,69
+Managerial,Situational Judgement,1,54
+Entry,Cognitive,1,60
+Executive,Personality,0,67
+Technical,Skills,0,82
+Graduate,Cognitive,1,78
+Entry,Situational Judgement,1,52
+Executive,Personality,1,87
+Professional,Skills,1,68
+Professional,Cognitive,1,87
+Entry,Personality,1,88
+Entry,Skills,0,91
+Executive,Skills,1,62
+Professional,Cognitive,1,83
+Professional,Skills,0,98
+Managerial,Situational Judgement,0,78
+Managerial,Personality,1,100
+Executive,Personality,1,60
+Technical,Skills,0,73
+Technical,Skills,1,73
+Executive,Skills,0,70
+Professional,Skills,0,67
+Managerial,Personality,1,87
+Executive,Personality,1,95
+Executive,Personality,1,63
+Executive,Personality,0,89
+Technical,Skills,0,81
+Graduate,Cognitive,1,83
+Professional,Personality,0,100
+Entry,Cognitive,0,81
+Technical,Skills,1,88
+Managerial,Situational Judgement,1,78
+Executive,Personality,1,76
+Technical,Skills,1,84
+Entry,Cognitive,1,94
+Graduate,Situational Judgement,0,75
+Managerial,Personality,1,73
+Technical,Skills,0,82
+Executive,Personality,0,81
+Executive,Personality,0,82
+Professional,Cognitive,1,75
+Graduate,Cognitive,0,81
+Managerial,Personality,0,75
+Technical,Cognitive,0,100
+Technical,Cognitive,1,51
+Executive,Skills,1,77
+Managerial,Situational Judgement,1,67
+Graduate,Situational Judgement,0,66
+Graduate,Cognitive,1,70
+Managerial,Situational Judgement,0,59
+Technical,Skills,1,77
+Managerial,Situational Judgement,0,70
+Executive,Personality,0,48
+Executive,Personality,0,92
+Professional,Cognitive,1,100
+Technical,Skills,1,84
+Executive,Personality,0,84
+Managerial,Personality,1,70
+Entry,Personality,1,59
+Managerial,Skills,1,61
+Entry,Skills,1,71
+Technical,Cognitive,0,77
+Professional,Cognitive,1,82
+Graduate,Situational Judgement,0,90
+Managerial,Personality,1,88
+Executive,Personality,0,78
+Executive,Personality,1,59
+Professional,Situational Judgement,0,49
+Technical,Skills,1,80
+Managerial,Personality,1,75
+Graduate,Situational Judgement,1,84
+Professional,Situational Judgement,1,61
+Entry,Skills,1,77
+Managerial,Skills,0,63
+Executive,Personality,1,67
+Executive,Personality,1,77
+Technical,Cognitive,1,63
+Managerial,Situational Judgement,0,99
+Professional,Situational Judgement,1,80
+Graduate,Situational Judgement,1,68
+Entry,Skills,1,55
+Entry,Skills,1,64
+Professional,Situational Judgement,1,59
+Executive,Personality,0,82
+Entry,Cognitive,1,73
+Graduate,Cognitive,0,84
+Entry,Cognitive,1,69
+Managerial,Personality,1,72
+Technical,Skills,0,84
+Professional,Situational Judgement,1,69
+Professional,Skills,0,78
+Graduate,Cognitive,1,85
+Managerial,Situational Judgement,1,57
+Executive,Personality,1,79
+Graduate,Cognitive,1,88
+Executive,Personality,1,80
+Technical,Skills,1,76
+Entry,Personality,0,64
+Executive,Personality,0,70
+Managerial,Skills,1,100
+Entry,Skills,0,78
+Professional,Personality,0,80
+Technical,Cognitive,1,61
+Technical,Skills,0,78
+Technical,Skills,1,62
+Technical,Skills,0,87
+Professional,Skills,1,76
+Entry,Personality,1,85
+Managerial,Personality,1,65
+Technical,Skills,0,84
+Managerial,Skills,0,69
+Executive,Personality,1,67
+Managerial,Situational Judgement,0,97
+Entry,Personality,0,62
+Technical,Skills,1,79
+Professional,Cognitive,0,57
+Managerial,Personality,0,72
+Technical,Cognitive,1,77
+Graduate,Situational Judgement,0,47
+Technical,Cognitive,0,54
+Managerial,Personality,1,98
+Entry,Personality,1,71
+Executive,Personality,0,97
+Technical,Skills,0,85
+Graduate,Cognitive,0,80
+Professional,Cognitive,1,90
+Entry,Situational Judgement,1,78
+Entry,Personality,0,70
+Managerial,Personality,1,73
+Graduate,Cognitive,1,100
+Managerial,Personality,1,72
+Technical,Cognitive,0,72
+Entry,Situational Judgement,1,70
+Professional,Personality,0,98
+Professional,Cognitive,0,58
+Entry,Personality,1,45
+Graduate,Situational Judgement,0,100
+Graduate,Cognitive,1,71
+Executive,Skills,0,92
+Managerial,Skills,1,68
+Graduate,Cognitive,1,89
+Managerial,Personality,0,63
+Professional,Cognitive,1,77
+Technical,Cognitive,0,47
+Professional,Cognitive,1,57
+Professional,Personality,1,67
+Technical,Cognitive,1,86
+Managerial,Situational Judgement,1,68
+Managerial,Personality,1,52
+Professional,Personality,0,70
+Entry,Personality,0,69
+Managerial,Skills,1,52
+Managerial,Situational Judgement,1,43
+Technical,Skills,1,70
+Graduate,Cognitive,0,84
+Professional,Cognitive,1,72
+Graduate,Situational Judgement,1,76
+Entry,Skills,1,66
+Executive,Personality,0,76
+Professional,Personality,0,64
+Managerial,Personality,1,65
+Professional,Situational Judgement,1,75
+Executive,Personality,0,70
+Graduate,Cognitive,1,95
+Entry,Skills,0,61
+Technical,Cognitive,0,56
+Graduate,Cognitive,1,73
+Technical,Cognitive,0,95
+Professional,Situational Judgement,1,86
+Professional,Cognitive,1,65
+Managerial,Personality,1,67
+Executive,Personality,0,75
+Technical,Cognitive,1,69
+Executive,Personality,1,82
+Technical,Skills,1,69
+Executive,Personality,0,80
+Executive,Personality,1,87
+Graduate,Cognitive,0,95
+Managerial,Situational Judgement,1,90
+Graduate,Situational Judgement,0,68
+Technical,Cognitive,1,44
+Technical,Skills,1,90
+Technical,Skills,1,70
+Graduate,Cognitive,1,66
+Managerial,Personality,1,88
+Executive,Personality,1,84
+Executive,Personality,1,73
+Executive,Personality,1,100
+Technical,Skills,1,74
+Executive,Personality,0,66
+Professional,Personality,0,59
+Technical,Skills,1,81
+Managerial,Situational Judgement,1,71
+Technical,Cognitive,1,52
+Executive,Personality,1,68
+Technical,Skills,0,75
+Graduate,Cognitive,0,89
+Technical,Cognitive,0,86
+Managerial,Personality,0,77
+Executive,Personality,1,72
+Entry,Cognitive,0,83
+Graduate,Cognitive,0,57
+Graduate,Cognitive,0,69
+Entry,Skills,0,42
+Entry,Situational Judgement,1,87
+Graduate,Cognitive,1,72
+Managerial,Skills,0,58
+Technical,Skills,0,74
+Entry,Cognitive,1,84
+Entry,Cognitive,0,47
+Professional,Situational Judgement,0,82
+Managerial,Personality,1,94
+Managerial,Personality,0,99
+Graduate,Situational Judgement,0,80
+Managerial,Personality,0,55
+Graduate,Cognitive,0,79
+Graduate,Situational Judgement,1,34
+Executive,Personality,0,72
+Graduate,Situational Judgement,1,72
+Executive,Personality,0,78
+Graduate,Cognitive,1,68
+Executive,Personality,1,69
+Entry,Personality,1,75
+Professional,Skills,1,91
+Managerial,Personality,1,83
+Managerial,Situational Judgement,1,76
+Professional,Personality,0,59
+Executive,Personality,0,95
+Executive,Personality,1,69
+Graduate,Cognitive,0,92
+Graduate,Situational Judgement,0,84
+Managerial,Skills,0,88
+Entry,Situational Judgement,1,46
+Professional,Situational Judgement,1,57
+Entry,Personality,1,89
+Executive,Personality,0,67
+Graduate,Cognitive,1,86
+Graduate,Cognitive,1,84
+Professional,Cognitive,1,67
+Professional,Cognitive,1,82
+Executive,Skills,1,51
+Graduate,Situational Judgement,0,80
+Executive,Personality,0,82
+Professional,Situational Judgement,0,89
+Graduate,Cognitive,1,66
+Managerial,Skills,1,87
+Professional,Cognitive,1,64
+Executive,Personality,1,37
+Managerial,Personality,1,71
+Managerial,Skills,0,56
+Entry,Cognitive,1,91
+Entry,Skills,0,75
+Technical,Skills,1,91
+Professional,Personality,1,77
+Technical,Cognitive,0,71
+Professional,Personality,1,63
+Managerial,Personality,0,77
+Executive,Skills,0,83
+Professional,Cognitive,1,54
+Entry,Cognitive,0,56
+Technical,Skills,1,84
+Professional,Situational Judgement,1,80
+Managerial,Situational Judgement,1,48
+Entry,Situational Judgement,1,47
+Technical,Cognitive,1,86
+Professional,Personality,1,67
+Entry,Cognitive,0,65
+Executive,Skills,1,62
+Technical,Skills,1,71
+Managerial,Skills,1,83
+Technical,Skills,1,80
+Technical,Skills,1,80
+Technical,Skills,1,77
+Graduate,Situational Judgement,0,80
+Entry,Situational Judgement,1,84
+Technical,Skills,0,86
+Technical,Cognitive,1,49
+Professional,Situational Judgement,1,68
+Professional,Skills,1,51
+Executive,Personality,1,72
+Managerial,Situational Judgement,0,48
+Entry,Cognitive,0,79
+Executive,Skills,1,55
+Entry,Situational Judgement,0,60
+Graduate,Cognitive,1,70
+Graduate,Cognitive,1,82
+Managerial,Situational Judgement,0,49
+Entry,Skills,0,85
+Graduate,Cognitive,1,77
+Entry,Personality,0,79
+Graduate,Cognitive,1,86
+Executive,Personality,0,82
+Entry,Skills,0,77
+Managerial,Personality,1,85
+Professional,Skills,0,60
+Managerial,Personality,1,89
+Executive,Skills,1,96
+Professional,Skills,1,89
+Entry,Personality,1,70
+Professional,Situational Judgement,0,73
+Entry,Situational Judgement,0,58
+Professional,Situational Judgement,1,77
+Executive,Skills,0,74
+Entry,Cognitive,0,80
+Entry,Cognitive,1,74
+Entry,Skills,0,81
+Graduate,Cognitive,1,91
+Executive,Personality,0,81
+Managerial,Situational Judgement,0,92
+Graduate,Cognitive,1,95
+Professional,Situational Judgement,0,70
+Executive,Personality,1,84
+Executive,Skills,1,63
+Managerial,Situational Judgement,1,100
+Professional,Personality,0,74
+Professional,Personality,0,100
+Executive,Personality,0,79
+Technical,Skills,0,78
+Managerial,Situational Judgement,1,76
+Professional,Personality,0,68
+Executive,Personality,0,79
+Technical,Skills,1,72
+Professional,Skills,0,69
+Executive,Personality,1,72
+Technical,Skills,1,86
+Technical,Cognitive,1,82
+Technical,Skills,0,76
+Managerial,Personality,0,76
+Executive,Personality,0,81
+Graduate,Cognitive,0,84
+Graduate,Cognitive,1,87
+Professional,Personality,1,61
+Graduate,Situational Judgement,0,82
+Technical,Skills,1,79
+Professional,Cognitive,1,58
+Professional,Personality,0,75
+Executive,Personality,0,72
+Executive,Personality,0,81
+Professional,Situational Judgement,0,44
+Entry,Skills,1,72
+Technical,Skills,0,81
+Executive,Personality,1,81
+Graduate,Cognitive,1,76
+Managerial,Situational Judgement,1,61
+Graduate,Cognitive,0,81
+Graduate,Cognitive,1,71
+Professional,Personality,0,42
+Managerial,Situational Judgement,1,61
+Managerial,Personality,0,83
+Entry,Cognitive,1,64
+Technical,Cognitive,0,52
+Graduate,Situational Judgement,1,73
+Entry,Situational Judgement,1,87
+Graduate,Cognitive,1,75
+Managerial,Personality,1,75
+Executive,Personality,1,71
+Professional,Personality,1,86
+Technical,Skills,1,86
+Managerial,Personality,1,84
+Managerial,Situational Judgement,1,60
+Graduate,Situational Judgement,1,74
+Graduate,Cognitive,1,78
+Professional,Situational Judgement,0,70
+Graduate,Situational Judgement,0,85
+Executive,Personality,1,72
+Technical,Skills,0,66
+Managerial,Personality,0,60
+Professional,Cognitive,1,46
+Professional,Situational Judgement,0,87
+Managerial,Personality,1,66
+Entry,Cognitive,1,58
+Professional,Cognitive,1,52
+Entry,Skills,1,60
+Graduate,Cognitive,1,95
+Professional,Skills,0,35
+Professional,Skills,1,58
+Technical,Cognitive,0,57
+Entry,Situational Judgement,1,100
+Entry,Personality,1,64
+Managerial,Situational Judgement,1,63
+Technical,Skills,1,78
+Executive,Personality,0,87
+Entry,Cognitive,0,74
+Technical,Cognitive,1,77
+Technical,Skills,0,80
+Graduate,Cognitive,0,81
+Technical,Skills,0,75
+Executive,Personality,1,71
+Entry,Personality,0,92
+Managerial,Skills,0,77
+Managerial,Personality,0,79
+Graduate,Cognitive,1,74
+Executive,Personality,1,92
+Professional,Cognitive,1,57
+Technical,Skills,0,76
+Graduate,Situational Judgement,1,81
+Entry,Cognitive,0,78
+Managerial,Situational Judgement,0,56
+Graduate,Situational Judgement,1,64
+Entry,Personality,1,81
+Graduate,Situational Judgement,0,68
+Professional,Cognitive,1,67
+Technical,Skills,1,76
+Entry,Cognitive,0,61
+Professional,Cognitive,1,93
+Entry,Situational Judgement,1,62
+Managerial,Skills,1,52
+Technical,Cognitive,1,73
+Technical,Skills,0,69
+Graduate,Situational Judgement,0,70
+Entry,Situational Judgement,0,76
+Graduate,Situational Judgement,0,76
+Professional,Cognitive,0,69
+Executive,Personality,1,87
+Executive,Personality,0,65
+Executive,Personality,1,72
+Technical,Skills,0,61
+Professional,Skills,1,74
+Entry,Skills,0,55
+Technical,Skills,1,81
+Executive,Personality,1,80
+Professional,Situational Judgement,0,46
+Managerial,Skills,0,94
+Executive,Personality,0,78
+Technical,Skills,1,69
+Entry,Skills,0,84
+Managerial,Skills,1,84
+Technical,Skills,1,68
+Technical,Skills,1,90
+Technical,Cognitive,1,63
+Executive,Skills,0,68
+Technical,Skills,1,74
+Technical,Skills,1,69
+Managerial,Personality,1,99
+Executive,Personality,0,80
+Managerial,Personality,1,74
+Professional,Skills,0,17
+Technical,Skills,1,78
+Managerial,Personality,1,68
+Professional,Skills,1,55
+Technical,Skills,1,95
+Executive,Personality,0,84
+Graduate,Situational Judgement,0,74
+Technical,Skills,0,70
+Professional,Situational Judgement,1,64
+Entry,Cognitive,0,100
+Executive,Personality,1,64
+Professional,Personality,1,95
+Graduate,Cognitive,1,74
+Technical,Skills,1,70
+Executive,Personality,1,68
+Technical,Skills,0,85
+Technical,Cognitive,1,53
+Professional,Situational Judgement,0,80
+Graduate,Situational Judgement,0,58
+Executive,Personality,1,65
+Managerial,Personality,0,70
+Managerial,Personality,0,80
+Managerial,Situational Judgement,0,64
+Entry,Skills,0,38
+Executive,Personality,1,75
+Graduate,Situational Judgement,1,53
+Executive,Personality,0,70
+Technical,Skills,0,87
+Managerial,Personality,0,89
+Entry,Skills,1,77
+Executive,Personality,1,70
+Professional,Situational Judgement,0,76
+Entry,Cognitive,0,72
+Managerial,Personality,0,72
+Professional,Cognitive,1,65
+Executive,Personality,1,65
+Professional,Skills,0,78
+Technical,Skills,1,92
+Executive,Personality,1,89
+Graduate,Cognitive,0,77
+Technical,Cognitive,0,73
+Executive,Personality,0,85
+Managerial,Situational Judgement,1,91
+Entry,Cognitive,0,69
+Managerial,Skills,0,49
+Professional,Situational Judgement,0,81
+Professional,Situational Judgement,1,67
+Graduate,Cognitive,0,68
+Graduate,Cognitive,1,82
+Technical,Cognitive,0,68
+Executive,Personality,1,86
+Executive,Personality,0,88
+Professional,Skills,1,78
+Professional,Personality,0,65
+Technical,Cognitive,1,80
+Graduate,Cognitive,0,64
+Executive,Personality,1,61
+Managerial,Situational Judgement,1,74
+Professional,Situational Judgement,1,74
+Professional,Cognitive,1,76
+Graduate,Cognitive,1,62
+Executive,Personality,1,66
+Entry,Cognitive,1,82
+Graduate,Cognitive,1,80
+Professional,Cognitive,1,62
+Managerial,Situational Judgement,1,40
+Professional,Cognitive,0,74
+Executive,Skills,0,42
+Entry,Personality,0,43
+Professional,Personality,0,51
+Managerial,Situational Judgement,0,53
+Graduate,Cognitive,1,85
+Professional,Cognitive,1,82
+Technical,Cognitive,1,82
+Technical,Skills,1,88
+Technical,Skills,0,78
+Graduate,Cognitive,1,88
+Technical,Skills,1,85
+Executive,Skills,0,74
+Graduate,Cognitive,1,69
+Graduate,Cognitive,0,84
+Managerial,Personality,1,86
+Executive,Personality,0,78
+Executive,Personality,1,66
+Managerial,Personality,0,85
+Professional,Cognitive,1,72
+Professional,Skills,0,52
+Executive,Personality,0,73
+Executive,Skills,1,69
+Managerial,Situational Judgement,1,88
+Professional,Situational Judgement,0,82
+Graduate,Situational Judgement,1,85
+Professional,Skills,1,79
+Entry,Personality,1,58
+Managerial,Personality,0,77
+Executive,Skills,1,51
+Executive,Personality,1,88
+Entry,Cognitive,1,76
+Graduate,Cognitive,1,84
+Graduate,Cognitive,1,87
+Professional,Cognitive,0,75
+Professional,Situational Judgement,0,59
+Technical,Skills,1,77
+Professional,Situational Judgement,1,82
+Technical,Cognitive,1,42
+Managerial,Situational Judgement,0,84
+Executive,Personality,1,86
+Entry,Skills,1,96
+Graduate,Cognitive,0,89
+Professional,Cognitive,0,72
+Technical,Cognitive,1,77
+Managerial,Skills,1,97
+Graduate,Situational Judgement,1,71
+Technical,Skills,1,87
+Graduate,Situational Judgement,1,89
+Managerial,Skills,1,27
+Managerial,Personality,1,63
+Managerial,Personality,1,84
+Professional,Personality,1,76
+Professional,Personality,0,72
+Managerial,Situational Judgement,1,62
+Executive,Personality,1,68
+Technical,Cognitive,0,63
+Professional,Skills,1,68
+Entry,Skills,0,78
+Technical,Cognitive,1,98
+Graduate,Cognitive,0,69
+Managerial,Personality,1,76
+Entry,Cognitive,1,50
+Professional,Situational Judgement,0,79
+Managerial,Personality,1,68
+Managerial,Skills,1,71
+Managerial,Personality,1,59
+Entry,Situational Judgement,0,76
+Professional,Skills,0,83
+Entry,Personality,0,81
+Entry,Personality,0,59
+Technical,Skills,1,77
+Technical,Skills,0,78
+Technical,Skills,1,76
+Executive,Personality,0,81
+Managerial,Situational Judgement,0,96
+Entry,Cognitive,0,80
+Executive,Personality,1,90
+Executive,Personality,0,85
+Technical,Cognitive,1,88
+Graduate,Situational Judgement,0,62
+Managerial,Personality,1,93
+Executive,Personality,0,74
+Graduate,Cognitive,1,86
+Graduate,Cognitive,0,82
+Executive,Personality,0,77
+Technical,Cognitive,1,58
+Professional,Skills,1,45
+Professional,Situational Judgement,0,63
+Technical,Skills,1,91
+Graduate,Cognitive,0,89
+Executive,Personality,1,52
+Technical,Skills,0,88
+Executive,Personality,0,77
+Executive,Skills,0,71
+Technical,Cognitive,1,40
+Technical,Skills,0,84
+Entry,Situational Judgement,0,77
+Entry,Situational Judgement,0,32
+Executive,Skills,1,93
+Graduate,Cognitive,0,84
+Executive,Personality,1,88
+Technical,Cognitive,1,64
+Managerial,Personality,0,72
+Managerial,Personality,1,73
+Graduate,Situational Judgement,0,84
+Technical,Skills,1,87
+Entry,Skills,1,84
+Managerial,Situational Judgement,0,46
+Professional,Skills,0,63
+Entry,Skills,0,52
+Professional,Cognitive,1,81
+Technical,Skills,0,95
+Technical,Skills,0,73
+Graduate,Cognitive,0,79
+Entry,Situational Judgement,0,64
+Technical,Cognitive,1,87
+Managerial,Personality,1,73
+Executive,Personality,1,60
+Managerial,Personality,0,94
+Entry,Cognitive,0,65
+Entry,Situational Judgement,1,50
+Executive,Skills,1,83
+Graduate,Cognitive,1,85
+Managerial,Personality,1,94
+Entry,Personality,0,61
+Executive,Personality,1,74
+Managerial,Situational Judgement,1,52
+Graduate,Cognitive,1,77
+Technical,Skills,1,86
+Graduate,Cognitive,1,87
+Executive,Personality,1,74
+Technical,Cognitive,1,92
+Professional,Skills,0,89
+Professional,Personality,0,100
+Professional,Personality,0,75
+Graduate,Cognitive,1,77
+Executive,Personality,0,87
+Graduate,Cognitive,1,83
+Managerial,Situational Judgement,1,48
+Executive,Personality,1,86
+Technical,Skills,0,75
+Managerial,Personality,1,86
+Managerial,Situational Judgement,0,72
+Managerial,Situational Judgement,1,67
+Graduate,Cognitive,1,85
+Technical,Skills,0,78
+Technical,Skills,1,94
+Executive,Personality,0,80
+Managerial,Situational Judgement,0,70
+Managerial,Personality,1,72
+Graduate,Cognitive,1,88
+Executive,Personality,0,76
+Technical,Cognitive,1,86
+Entry,Cognitive,1,62
+Managerial,Skills,1,45
+Executive,Skills,0,89
+Technical,Skills,1,77
+Technical,Skills,1,99
+Executive,Personality,1,74
+Technical,Cognitive,1,99
+Entry,Situational Judgement,0,80
+Graduate,Situational Judgement,0,83
+Executive,Personality,1,48
+Technical,Skills,0,94
+Managerial,Personality,0,73
+Technical,Skills,0,86
+Professional,Situational Judgement,0,82
+Graduate,Cognitive,1,79
+Graduate,Situational Judgement,1,82
+Professional,Situational Judgement,1,74
+Executive,Personality,1,90
+Technical,Skills,0,82
+Executive,Skills,0,84
+Executive,Personality,1,79
+Graduate,Cognitive,1,92
+Graduate,Cognitive,0,99
+Managerial,Personality,0,73
+Executive,Personality,1,85
+Managerial,Personality,1,92
+Entry,Skills,0,95
+Managerial,Situational Judgement,0,79
+Graduate,Cognitive,0,79
+Executive,Personality,0,92
+Executive,Skills,1,76
+Graduate,Cognitive,0,96
+Executive,Personality,0,60
+Technical,Cognitive,1,88
+Executive,Personality,0,68
+Graduate,Situational Judgement,0,90
+Managerial,Skills,1,63
+Graduate,Cognitive,1,87
+Professional,Cognitive,0,61
+Executive,Skills,0,77
+Professional,Cognitive,0,76
+Executive,Personality,0,67
+Professional,Cognitive,1,52
+Entry,Cognitive,0,87
+Executive,Personality,1,69
+Technical,Cognitive,1,67
+Managerial,Situational Judgement,1,74
+Professional,Cognitive,1,48
+Graduate,Situational Judgement,0,83
+Graduate,Cognitive,1,67
+Professional,Personality,1,79
+Entry,Cognitive,1,75
+Executive,Personality,1,87
+Entry,Situational Judgement,1,83
+Technical,Cognitive,0,77
+Technical,Cognitive,1,70
+Graduate,Cognitive,1,92
+Graduate,Cognitive,0,77
+Executive,Skills,1,84
+Technical,Skills,0,78
+Managerial,Personality,1,88
+Entry,Skills,1,70
+Technical,Skills,1,91
+Executive,Personality,0,85
+Technical,Skills,1,73
+Graduate,Situational Judgement,0,39
+Technical,Skills,1,72
+Managerial,Personality,1,53
+Executive,Personality,0,65
+Graduate,Cognitive,1,75
+Executive,Personality,1,59
+Technical,Skills,1,87
+Entry,Personality,0,83
+Managerial,Situational Judgement,1,56
+Graduate,Situational Judgement,1,78
+Technical,Skills,1,83
+Graduate,Cognitive,1,78
+Managerial,Personality,1,67
+Managerial,Skills,0,74
+Managerial,Situational Judgement,0,46
+Executive,Personality,1,75
+Entry,Personality,1,73
+Technical,Skills,0,81
+Managerial,Situational Judgement,1,48
+Managerial,Personality,1,64
+Graduate,Cognitive,1,71
+Executive,Skills,0,81
+Executive,Personality,1,75
+Entry,Skills,1,56
+Managerial,Personality,1,79
+Graduate,Cognitive,0,64
+Graduate,Cognitive,0,81
+Technical,Cognitive,0,67
+Professional,Personality,0,80
+Technical,Skills,1,74
+Graduate,Cognitive,1,73
+Entry,Personality,0,68
+Executive,Skills,1,76
+Professional,Situational Judgement,1,67
+Managerial,Situational Judgement,1,100
+Technical,Skills,0,79
+Technical,Skills,1,64
+Entry,Skills,0,99
+Executive,Personality,1,73
+Entry,Situational Judgement,0,75
+Professional,Situational Judgement,1,80
+Graduate,Cognitive,1,95
+Graduate,Cognitive,0,71
+Managerial,Skills,0,77
+Graduate,Cognitive,1,83
+Professional,Skills,1,50
+Professional,Situational Judgement,1,80
+Professional,Situational Judgement,0,65
+Executive,Personality,1,76
+Technical,Skills,1,85
+Entry,Skills,1,64
+Executive,Personality,1,64
+Professional,Cognitive,1,48
+Managerial,Personality,1,74
+Graduate,Cognitive,1,79
+Graduate,Situational Judgement,1,85
+Professional,Skills,0,72
+Professional,Cognitive,1,93
+Technical,Cognitive,0,60
+Managerial,Situational Judgement,0,61
+Professional,Situational Judgement,0,100
+Graduate,Cognitive,1,96
+Managerial,Skills,0,75
+Managerial,Personality,1,83
+Entry,Skills,1,60
+Executive,Personality,0,87
+Managerial,Situational Judgement,1,32
+Entry,Personality,0,64
+Executive,Personality,0,81
+Graduate,Cognitive,1,76
+Graduate,Cognitive,1,77
+Professional,Personality,1,60
+Professional,Cognitive,0,100
+Technical,Cognitive,0,67
+Technical,Skills,1,82
+Managerial,Situational Judgement,0,64
+Professional,Cognitive,1,65
+Technical,Cognitive,1,78
+Managerial,Personality,1,67
+Entry,Cognitive,1,99
+Managerial,Personality,0,73
+Graduate,Cognitive,1,72
+Executive,Personality,0,87
+Technical,Skills,1,79
+Executive,Personality,0,100
+Executive,Skills,0,72
+Managerial,Personality,1,69
+Executive,Personality,0,88
+Technical,Skills,1,83
+Managerial,Situational Judgement,0,78
+Entry,Skills,0,69
+Technical,Skills,0,82
+Entry,Skills,1,84
+Executive,Personality,1,75
+Graduate,Cognitive,1,96
+Technical,Skills,1,75
+Managerial,Personality,1,96
+Managerial,Personality,0,75
+Executive,Personality,1,81
+Graduate,Cognitive,1,82
+Entry,Personality,0,59
+Technical,Skills,0,85
+Managerial,Personality,0,84
+Managerial,Personality,0,70
+Managerial,Personality,1,79
+Technical,Skills,1,83
+Professional,Situational Judgement,1,53
+Executive,Personality,1,48
+Graduate,Cognitive,1,86
+Professional,Cognitive,1,71
+Professional,Situational Judgement,0,72
+Managerial,Personality,1,51
+Technical,Skills,1,87
+Entry,Skills,1,55
+Technical,Cognitive,0,60
+Executive,Personality,1,91
+Entry,Personality,0,54
+Technical,Skills,0,78
+Managerial,Personality,1,80
+Professional,Skills,1,52
+Managerial,Skills,0,37
+Technical,Skills,1,82
+Managerial,Skills,1,57
+Professional,Skills,1,94
+Technical,Skills,0,85
+Technical,Skills,1,82
+Graduate,Cognitive,0,73
+Technical,Skills,1,91
+Graduate,Cognitive,0,76
+Technical,Skills,1,79
+Graduate,Cognitive,1,74
+Entry,Cognitive,1,81
+Managerial,Situational Judgement,1,76
+Graduate,Cognitive,1,78
+Graduate,Situational Judgement,1,66
+Technical,Skills,1,84
+Managerial,Personality,1,79
+Managerial,Situational Judgement,0,52
+Professional,Personality,0,53
+Graduate,Situational Judgement,0,70
+Graduate,Cognitive,0,89
+Entry,Personality,0,90
+Managerial,Personality,1,89
+Graduate,Situational Judgement,1,46
+Managerial,Personality,1,97
+Graduate,Cognitive,1,67
+Technical,Cognitive,1,82
+Professional,Situational Judgement,1,92
+Managerial,Situational Judgement,0,70
+Executive,Personality,0,54
+Graduate,Cognitive,0,97
+Professional,Skills,1,89
+Executive,Personality,1,79
+Technical,Skills,0,70
+Entry,Skills,1,81
+Professional,Cognitive,1,76
+Entry,Personality,1,73
+Professional,Cognitive,1,60
+Executive,Personality,0,77
+Executive,Personality,1,85
+Executive,Personality,0,91
+Technical,Skills,1,79
+Professional,Personality,0,88
+Executive,Personality,1,72
+Entry,Situational Judgement,1,58
+Professional,Cognitive,0,62
+Managerial,Personality,1,79
+Executive,Personality,1,65
+Technical,Skills,1,79
+Managerial,Personality,1,88
+Graduate,Situational Judgement,0,92
+Entry,Skills,0,99
+Entry,Situational Judgement,1,64
+Entry,Skills,0,70
+Professional,Cognitive,0,74
+Executive,Skills,1,78
+Graduate,Cognitive,1,100
+Executive,Personality,0,77
+Professional,Cognitive,0,55
+Technical,Cognitive,0,52
+Executive,Personality,0,88
+Graduate,Situational Judgement,0,62
+Managerial,Skills,1,80
+Managerial,Situational Judgement,0,76
+Entry,Personality,1,65
+Professional,Cognitive,1,100
+Entry,Personality,0,66
+Technical,Cognitive,0,96
+Technical,Skills,0,77
+Executive,Personality,1,80
+Graduate,Cognitive,1,99
+Executive,Skills,0,55
+Executive,Personality,0,82
+Entry,Personality,1,77
+Technical,Skills,0,80
+Professional,Skills,0,70
+Managerial,Personality,1,78
+Technical,Skills,0,94
+Entry,Personality,0,47
+Entry,Cognitive,1,74
+Technical,Cognitive,0,72
+Entry,Situational Judgement,1,54
+Executive,Personality,0,88
+Managerial,Situational Judgement,0,70
+Executive,Skills,1,60
+Executive,Personality,0,95
+Managerial,Personality,0,69
+Technical,Cognitive,0,69
+Managerial,Situational Judgement,1,76
+Entry,Situational Judgement,0,64
+Managerial,Personality,1,88
+Professional,Personality,0,65
+Graduate,Cognitive,1,64
+Entry,Skills,0,81
+Executive,Skills,0,74
+Executive,Skills,0,53
+Technical,Skills,1,96
+Technical,Cognitive,1,79
+Managerial,Situational Judgement,1,86
+Executive,Personality,1,55
+Technical,Skills,0,85
+Managerial,Personality,0,99
+Professional,Personality,1,80
+Graduate,Cognitive,1,60
+Graduate,Situational Judgement,1,67
+Executive,Skills,1,66
+Executive,Personality,0,84
+Entry,Cognitive,1,61
+Professional,Situational Judgement,1,80
+Executive,Skills,0,76
+Professional,Situational Judgement,0,62
+Managerial,Situational Judgement,0,69
+Entry,Personality,0,89
+Executive,Skills,1,63
+Technical,Skills,0,72
+Technical,Cognitive,0,60
+Managerial,Skills,1,74
+Entry,Personality,1,66
+Technical,Skills,1,85
+Professional,Personality,1,49
+Graduate,Situational Judgement,0,72
+Executive,Personality,1,91
+Professional,Personality,1,43
+Executive,Skills,0,69
+Executive,Skills,1,92
+Managerial,Situational Judgement,0,70
+Executive,Personality,1,89
+Executive,Personality,1,91
+Executive,Personality,1,100
+Graduate,Cognitive,1,72
+Technical,Skills,1,82
+Graduate,Situational Judgement,0,84
+Professional,Cognitive,1,72
+Entry,Cognitive,1,76
+Entry,Cognitive,0,60
+Professional,Skills,1,69
+Entry,Cognitive,1,64
+Technical,Cognitive,1,73
+Graduate,Situational Judgement,1,78
+Professional,Cognitive,0,72
+Graduate,Cognitive,0,75
+Entry,Cognitive,1,68
+Managerial,Situational Judgement,0,97
+Managerial,Situational Judgement,0,82
+Professional,Situational Judgement,0,91
+Graduate,Cognitive,1,60
+Entry,Situational Judgement,0,78
+Graduate,Cognitive,0,70
+Graduate,Cognitive,0,83
+Managerial,Situational Judgement,1,47
+Graduate,Cognitive,1,72
+Graduate,Cognitive,1,70
+Professional,Situational Judgement,1,73
+Technical,Skills,1,87
+Graduate,Cognitive,0,86
+Graduate,Cognitive,1,76
+Managerial,Personality,1,67
+Graduate,Cognitive,1,71
+Entry,Skills,1,68
+Technical,Cognitive,0,64
+Professional,Cognitive,0,82
+Executive,Personality,0,55
+Executive,Personality,0,84
+Executive,Personality,1,93
+Entry,Personality,0,83
+Technical,Skills,1,94
+Professional,Personality,1,58
+Managerial,Situational Judgement,0,84
+Professional,Personality,1,56
+Graduate,Cognitive,1,85
+Technical,Skills,1,96
+Professional,Cognitive,1,67
+Entry,Cognitive,1,73
+Graduate,Situational Judgement,0,79
+Graduate,Situational Judgement,0,75
+Entry,Situational Judgement,0,84
+Managerial,Skills,1,68
+Graduate,Cognitive,1,64
+Managerial,Personality,0,82
+Entry,Personality,1,59
+Entry,Cognitive,0,40
+Entry,Skills,1,74
+Entry,Skills,0,62
+Executive,Personality,1,74
+Executive,Personality,1,94
+Managerial,Personality,0,79
+Executive,Personality,1,70
+Professional,Skills,0,48
+Managerial,Situational Judgement,0,87
+Graduate,Cognitive,0,71
+Graduate,Cognitive,1,72
+Managerial,Personality,0,86
+Executive,Personality,1,70
+Managerial,Situational Judgement,1,74
+Professional,Situational Judgement,1,58
+Entry,Situational Judgement,1,100
+Technical,Skills,1,99
+Managerial,Skills,1,70
+Executive,Personality,0,96
+Technical,Cognitive,0,73
+Technical,Skills,0,86
+Entry,Personality,1,64
+Managerial,Skills,1,63
+Graduate,Cognitive,1,85
+Technical,Skills,1,65
+Graduate,Cognitive,1,88
+Entry,Cognitive,0,66
+Managerial,Situational Judgement,0,45
+Professional,Personality,1,91
+Executive,Personality,1,64
+Graduate,Cognitive,1,98
+Entry,Cognitive,0,63
+Professional,Cognitive,0,76
+Technical,Cognitive,0,68
+Professional,Situational Judgement,0,70
+Technical,Cognitive,0,51
+Managerial,Personality,0,85
+Entry,Cognitive,0,62
+Executive,Personality,0,54
+Professional,Skills,1,89
+Graduate,Cognitive,0,75
+Managerial,Situational Judgement,1,89
+Professional,Cognitive,0,56
+Professional,Skills,0,68
+Technical,Skills,0,80
+Executive,Personality,0,57
+Managerial,Personality,1,80
+Graduate,Cognitive,0,100
+Managerial,Skills,0,59
+Executive,Personality,1,52
+Professional,Cognitive,1,41
+Graduate,Situational Judgement,0,75
+Graduate,Situational Judgement,0,43
+Executive,Personality,0,89
+Managerial,Personality,1,69
+Executive,Personality,0,64
+Managerial,Personality,0,85
+Entry,Skills,1,82
+Executive,Personality,0,98
+Graduate,Cognitive,1,89
+Managerial,Situational Judgement,1,82
+Executive,Skills,0,70
+Executive,Skills,1,76
+Managerial,Personality,1,76
+Professional,Cognitive,0,39
+Technical,Skills,0,90
+Managerial,Situational Judgement,1,67
+Graduate,Cognitive,0,71
+Entry,Cognitive,0,100
+Managerial,Personality,1,65
+Managerial,Skills,0,81
+Graduate,Cognitive,1,100
+Professional,Skills,1,87
+Managerial,Personality,1,68
+Entry,Cognitive,0,62
+Graduate,Cognitive,1,88
+Graduate,Cognitive,0,81
+Professional,Skills,0,60
+Technical,Cognitive,0,47
+Executive,Personality,1,78
+Managerial,Skills,1,73
+Entry,Personality,0,48
+Technical,Skills,1,89
+Executive,Personality,1,83
+Executive,Personality,1,70
+Technical,Skills,0,89
+Entry,Skills,1,50
+Entry,Skills,1,84
+Managerial,Situational Judgement,1,74
+Entry,Situational Judgement,0,34
+Professional,Personality,1,87
+Graduate,Cognitive,0,76
+Entry,Personality,1,73
+Managerial,Personality,1,69
+Executive,Personality,0,68
+Graduate,Situational Judgement,0,72
+Graduate,Cognitive,1,86
+Graduate,Cognitive,1,77
+Managerial,Personality,1,67
+Graduate,Situational Judgement,1,72
+Entry,Personality,1,83
+Entry,Personality,0,93
+Executive,Personality,0,81
+Managerial,Personality,1,83
+Technical,Skills,1,76
+Technical,Skills,1,73
+Professional,Skills,1,64
+Executive,Personality,1,76
+Executive,Skills,0,52
+Professional,Personality,0,53
+Professional,Situational Judgement,1,67
+Graduate,Cognitive,0,71
+Graduate,Situational Judgement,1,40
+Professional,Situational Judgement,1,55
+Executive,Personality,1,52
+Graduate,Situational Judgement,0,50
+Executive,Skills,1,62
+Executive,Personality,0,94
+Professional,Personality,1,81
+Entry,Cognitive,0,61
+Entry,Skills,1,69
+Managerial,Situational Judgement,1,52
+Executive,Personality,1,74
+Entry,Skills,1,85
+Entry,Situational Judgement,0,88
+Entry,Personality,1,71
+Managerial,Personality,1,93
+Managerial,Skills,0,72
+Professional,Cognitive,0,61
+Professional,Situational Judgement,1,69
+Entry,Situational Judgement,1,68
+Technical,Skills,0,86
+Entry,Cognitive,1,58
+Graduate,Cognitive,0,74
+Graduate,Situational Judgement,1,95
+Entry,Cognitive,0,57
+Technical,Skills,1,74
+Executive,Personality,1,100
+Executive,Skills,0,66
+Executive,Personality,1,60
+Entry,Skills,1,82
+Graduate,Cognitive,1,88
+Professional,Cognitive,1,45
+Graduate,Cognitive,0,81
+Entry,Personality,1,82
+Managerial,Personality,1,83
+Managerial,Personality,0,80
+Executive,Personality,0,53
+Professional,Cognitive,1,71
+Technical,Skills,1,77
+Entry,Situational Judgement,0,76
+Technical,Cognitive,0,72
+Managerial,Personality,1,78
+Entry,Cognitive,1,55
+Technical,Skills,1,80
+Professional,Skills,0,87
+Executive,Personality,1,71
+Executive,Personality,0,100
+Managerial,Skills,0,73
+Professional,Personality,0,54
+Graduate,Cognitive,1,76
+Managerial,Personality,1,79
+Entry,Skills,1,68
+Technical,Skills,1,84
+Professional,Skills,0,61
+Professional,Situational Judgement,0,61
+Technical,Skills,1,91
+Entry,Cognitive,0,58
+Graduate,Cognitive,0,88
+Managerial,Personality,0,80
+Executive,Personality,1,91
+Entry,Personality,1,78
+Technical,Skills,1,81
+Graduate,Cognitive,0,62
+Executive,Personality,1,71
+Managerial,Personality,0,66
+Executive,Personality,1,82
+Executive,Personality,0,87
+Executive,Personality,0,95
+Executive,Skills,1,55
+Technical,Skills,1,77
+Technical,Skills,1,95
+Entry,Situational Judgement,0,63
+Executive,Personality,1,100
+Entry,Cognitive,1,59
+Professional,Personality,0,68
+Technical,Skills,1,85
+Technical,Skills,1,79
+Graduate,Situational Judgement,1,67
+Graduate,Cognitive,1,99
+Managerial,Personality,1,100
+Professional,Skills,0,70
+Professional,Personality,1,60
+Entry,Situational Judgement,1,74
+Technical,Skills,1,74
+Technical,Skills,1,86
+Entry,Skills,0,89
+Graduate,Cognitive,1,87
+Executive,Personality,1,93
+Executive,Personality,1,86
+Executive,Personality,1,76
+Managerial,Personality,1,83
+Executive,Personality,1,61
+Entry,Personality,1,73
+Graduate,Situational Judgement,0,94
+Graduate,Situational Judgement,0,85
+Graduate,Cognitive,0,67
+Professional,Situational Judgement,0,70
+Graduate,Situational Judgement,1,81
+Professional,Cognitive,1,54
+Managerial,Personality,1,75
+Technical,Cognitive,0,61
+Managerial,Personality,0,78
+Technical,Skills,1,81
+Professional,Skills,0,66
+Graduate,Cognitive,1,83
+Managerial,Personality,0,93
+Professional,Personality,0,97
+Graduate,Cognitive,0,79
+Graduate,Cognitive,1,87
+Graduate,Situational Judgement,1,86
+Technical,Skills,1,94
+Technical,Cognitive,1,77
+Technical,Skills,1,80
+Executive,Personality,1,70
+Technical,Skills,0,83
+Managerial,Personality,1,82
+Executive,Personality,1,71
+Technical,Cognitive,1,85
+Professional,Situational Judgement,1,73
+Professional,Situational Judgement,0,75
+Entry,Personality,0,59
+Managerial,Situational Judgement,1,56
+Executive,Personality,1,75
+Graduate,Cognitive,0,68
+Technical,Skills,1,70
+Managerial,Situational Judgement,1,74
+Technical,Skills,1,80
+Professional,Personality,0,49
+Managerial,Personality,1,78
+Technical,Cognitive,1,78
+Entry,Skills,1,57
+Managerial,Skills,0,73
+Professional,Skills,1,58
+Entry,Situational Judgement,1,69
+Professional,Skills,0,26
+Entry,Cognitive,1,75
+Graduate,Situational Judgement,1,77
+Entry,Cognitive,0,69
+Professional,Situational Judgement,1,92
+Managerial,Situational Judgement,1,76
+Technical,Cognitive,1,54
+Executive,Personality,1,87
+Executive,Personality,1,62
+Graduate,Cognitive,0,82
+Executive,Personality,1,97
+Executive,Skills,0,64
+Professional,Personality,0,99
+Technical,Cognitive,0,89
+Graduate,Situational Judgement,0,99
+Entry,Skills,1,66
+Entry,Cognitive,1,71
+Managerial,Personality,0,79
+Entry,Personality,1,58
+Managerial,Skills,0,57
+Executive,Skills,0,95
+Technical,Cognitive,1,54
+Graduate,Cognitive,1,88
+Managerial,Personality,1,75
+Technical,Skills,1,61
+Professional,Situational Judgement,0,50
+Technical,Skills,1,66
+Graduate,Cognitive,1,74
+Executive,Personality,0,71
+Graduate,Cognitive,1,77
+Managerial,Skills,0,76
+Executive,Personality,1,72
+Professional,Cognitive,1,72
+Professional,Personality,1,88
+Technical,Cognitive,0,73
+Entry,Cognitive,1,83
+Entry,Situational Judgement,0,76
+Entry,Situational Judgement,0,53
+Executive,Personality,1,70
+Graduate,Cognitive,1,62
+Executive,Personality,0,78
+Managerial,Skills,1,67
+Entry,Personality,0,64
+Technical,Skills,1,87
+Graduate,Situational Judgement,0,73
+Professional,Cognitive,0,63
+Entry,Cognitive,0,68
+Entry,Situational Judgement,1,80
+Entry,Personality,1,46
+Graduate,Cognitive,0,79
+Managerial,Personality,0,65
+Professional,Skills,1,66
+Graduate,Cognitive,0,89
+Executive,Personality,1,72
+Executive,Skills,0,59
+Technical,Skills,1,80
+Executive,Personality,1,54
+Professional,Skills,0,65
+Executive,Personality,1,87
+Professional,Personality,1,94
+Executive,Personality,0,89
+Technical,Skills,0,80
+Managerial,Personality,1,72
+Graduate,Cognitive,0,81
+Graduate,Cognitive,1,77
+Managerial,Personality,0,67
+Technical,Skills,1,95
+Executive,Personality,1,73
+Technical,Skills,1,84
+Executive,Personality,1,69
+Technical,Skills,0,87
+Technical,Skills,1,85
+Managerial,Situational Judgement,0,75
+Executive,Personality,0,93
+Professional,Personality,1,71
+Professional,Cognitive,0,81
+Professional,Personality,0,47
+Entry,Cognitive,0,65
+Graduate,Situational Judgement,1,65
+Technical,Skills,0,81
+Technical,Skills,1,79
+Technical,Skills,1,95
+Executive,Personality,1,86
+Managerial,Skills,1,87
+Entry,Personality,0,50
+Entry,Situational Judgement,1,65
+Entry,Cognitive,1,57
+Executive,Skills,1,70
+Professional,Situational Judgement,0,71
+Professional,Situational Judgement,1,93
+Professional,Cognitive,0,75
+Executive,Personality,1,77
+Entry,Skills,1,57
+Entry,Skills,1,60
+Entry,Skills,0,83
+Executive,Skills,0,73
+Graduate,Cognitive,1,74
+Entry,Skills,1,62
+Technical,Skills,1,82
+Graduate,Situational Judgement,0,92
+Graduate,Cognitive,1,89
+Managerial,Personality,1,89
+Professional,Skills,0,68
+Entry,Personality,0,85
+Entry,Situational Judgement,1,82
+Graduate,Cognitive,0,97
+Professional,Cognitive,1,74
+Managerial,Personality,0,79
+Managerial,Skills,1,89
+Technical,Skills,0,72
+Graduate,Cognitive,0,80
+Managerial,Situational Judgement,1,71
+Technical,Skills,1,87
+Managerial,Personality,1,74
+Graduate,Cognitive,1,91
+Professional,Situational Judgement,0,66
+Technical,Skills,1,74
+Managerial,Skills,0,56
+Entry,Situational Judgement,1,80
+Technical,Cognitive,1,97
+Executive,Personality,0,91
+Graduate,Cognitive,0,65
+Technical,Cognitive,1,66
+Entry,Personality,0,89
+Executive,Skills,0,82
+Executive,Personality,0,75
+Executive,Personality,1,85
+Executive,Skills,1,84
+Managerial,Skills,1,43
+Entry,Personality,0,60
+Executive,Personality,1,72
+Managerial,Personality,0,73
+Professional,Situational Judgement,1,84
+Professional,Situational Judgement,0,77
+Professional,Cognitive,0,67
+Graduate,Situational Judgement,0,98
+Graduate,Situational Judgement,0,73
+Technical,Cognitive,0,67
+Professional,Situational Judgement,0,97
+Executive,Personality,1,90
+Executive,Personality,0,76
+Executive,Personality,1,63
+Managerial,Situational Judgement,1,62
+Professional,Skills,0,74
+Technical,Skills,0,84
+Managerial,Personality,1,69
+Professional,Situational Judgement,1,47
+Managerial,Situational Judgement,0,86
+Entry,Cognitive,0,91
+Executive,Personality,1,97
+Executive,Personality,1,78
+Entry,Cognitive,1,69
+Graduate,Cognitive,1,71
+Professional,Cognitive,0,85
+Technical,Skills,1,80
+Professional,Skills,0,56
+Graduate,Cognitive,1,100
+Managerial,Personality,0,57
+Entry,Skills,0,32
+Managerial,Skills,0,94
+Managerial,Situational Judgement,1,95
+Technical,Skills,1,64
+Managerial,Skills,1,78
+Managerial,Personality,1,72
+Graduate,Cognitive,1,74
+Entry,Skills,0,69
+Managerial,Personality,0,80
+Entry,Personality,0,52
+Managerial,Personality,0,71
+Professional,Situational Judgement,1,78
+Technical,Skills,0,77
+Graduate,Situational Judgement,1,73
+Executive,Personality,0,85
+Entry,Cognitive,0,77
+Technical,Skills,1,97
+Technical,Cognitive,0,58
+Managerial,Personality,1,88
+Executive,Skills,0,66
+Entry,Skills,1,70
+Technical,Cognitive,1,70
+Executive,Skills,0,60
+Graduate,Cognitive,0,67
+Technical,Skills,1,87
+Technical,Cognitive,0,77
+Managerial,Situational Judgement,0,67
+Professional,Skills,0,96
+Entry,Skills,1,58
+Managerial,Personality,0,77
+Technical,Skills,1,89
+Graduate,Cognitive,1,91
+Executive,Personality,1,57
+Managerial,Skills,1,48
+Professional,Skills,0,88
+Professional,Skills,1,78
+Entry,Personality,1,58
+Technical,Cognitive,1,83
+Entry,Personality,1,77
+Professional,Skills,0,52
+Technical,Cognitive,1,54
+Professional,Personality,0,72
+Graduate,Situational Judgement,0,88
+Managerial,Situational Judgement,1,72
+Technical,Cognitive,0,62
+Technical,Skills,1,81
+Entry,Skills,1,83
+Managerial,Personality,1,76
+Professional,Personality,0,75
+Professional,Skills,1,90
+Technical,Skills,1,82
+Managerial,Personality,1,89
+Professional,Situational Judgement,0,52
+Entry,Personality,1,89
+Graduate,Cognitive,1,83
+Graduate,Cognitive,0,91
+Professional,Personality,1,79
+Graduate,Cognitive,0,65
+Executive,Personality,0,76
+Professional,Cognitive,0,81
+Technical,Cognitive,1,58
+Technical,Skills,0,73
+Managerial,Situational Judgement,0,79
+Entry,Personality,1,73
+Graduate,Cognitive,1,84
+Managerial,Personality,1,56
+Entry,Cognitive,0,77
+Technical,Skills,1,95
+Managerial,Skills,0,51
+Graduate,Cognitive,1,84
+Technical,Skills,1,82
+Executive,Skills,1,78
+Managerial,Situational Judgement,1,72
+Graduate,Situational Judgement,1,70
+Managerial,Skills,0,85
+Executive,Personality,1,52
+Professional,Personality,0,63
+Executive,Personality,0,76
+Executive,Personality,1,77
+Entry,Personality,1,80
+Technical,Skills,1,67
+Executive,Personality,0,87
+Professional,Skills,1,83
+Professional,Skills,1,76
+Technical,Skills,0,84
+Entry,Personality,0,65
+Managerial,Personality,0,68
+Technical,Cognitive,0,50
+Graduate,Cognitive,1,81
+Managerial,Situational Judgement,1,75
+Technical,Cognitive,0,75
+Technical,Skills,0,80
+Entry,Situational Judgement,0,75
+Technical,Skills,1,82
+Managerial,Personality,1,85
+Executive,Skills,1,71
+Graduate,Cognitive,1,89
+Managerial,Situational Judgement,1,61
+Entry,Personality,0,82
+Technical,Skills,1,81
+Entry,Skills,0,90
+Graduate,Cognitive,0,78
+Executive,Personality,0,82
+Technical,Skills,1,85
+Executive,Skills,1,75
+Executive,Personality,0,80
+Professional,Skills,1,100
+Technical,Cognitive,1,61
+Technical,Skills,1,80
+Executive,Personality,1,80
+Technical,Skills,1,73
+Entry,Personality,0,65
+Graduate,Cognitive,1,80
+Technical,Cognitive,1,92
+Technical,Skills,1,68
+Executive,Personality,1,79
+Managerial,Situational Judgement,0,53
+Professional,Personality,1,57
+Executive,Personality,0,80
+Executive,Personality,0,70
+Managerial,Personality,0,100
+Managerial,Situational Judgement,0,85
+Executive,Personality,1,95
+Graduate,Cognitive,1,83
+Professional,Cognitive,0,32
+Graduate,Situational Judgement,0,59
+Graduate,Situational Judgement,1,71
+Professional,Cognitive,0,72
+Technical,Skills,1,78
+Technical,Skills,0,87
+Technical,Skills,1,91
+Technical,Skills,1,88
+Professional,Situational Judgement,0,60
+Graduate,Situational Judgement,0,80
+Professional,Personality,0,100
+Executive,Personality,0,56
+Executive,Personality,1,90
+Managerial,Situational Judgement,1,65
+Technical,Skills,0,82
+Technical,Skills,1,91
+Professional,Skills,0,93
+Managerial,Personality,1,90
+Entry,Personality,0,51
+Graduate,Cognitive,0,65
+Entry,Situational Judgement,1,77
+Entry,Situational Judgement,1,63
+Managerial,Situational Judgement,1,74
+Managerial,Personality,1,96
+Professional,Personality,0,68
+Graduate,Cognitive,0,100
+Professional,Situational Judgement,1,62
+Managerial,Personality,1,89
+Technical,Cognitive,1,84
+Graduate,Cognitive,0,66
+Graduate,Cognitive,1,73
+Graduate,Cognitive,0,91
+Managerial,Situational Judgement,1,94
+Technical,Skills,1,73
+Professional,Cognitive,1,54
+Entry,Situational Judgement,1,72
+Managerial,Personality,0,89
+Executive,Personality,0,83
+Technical,Cognitive,1,83
+Managerial,Skills,0,66
+Technical,Cognitive,0,93
+Technical,Cognitive,1,51
+Executive,Personality,1,82
+Managerial,Personality,0,80
+Professional,Personality,1,61
+Technical,Skills,1,78
+Entry,Cognitive,0,75
+Graduate,Cognitive,1,90
+Executive,Personality,0,87
+Executive,Personality,1,74
+Graduate,Cognitive,1,78
+Graduate,Cognitive,0,77
+Entry,Situational Judgement,0,64
+Technical,Skills,1,77
+Executive,Personality,1,59
+Professional,Personality,1,55
+Technical,Skills,1,85
+Professional,Skills,1,70
+Technical,Cognitive,1,73
+Executive,Personality,0,68
+Graduate,Cognitive,1,97
+Graduate,Situational Judgement,0,64
+Executive,Skills,0,68
+Technical,Skills,1,77
+Executive,Personality,0,85
+Technical,Cognitive,0,80
+Executive,Personality,1,80
+Executive,Personality,0,65
+Graduate,Cognitive,0,72
+Managerial,Personality,1,74
+Entry,Skills,1,44
+Professional,Personality,1,70
+Entry,Skills,1,54
+Executive,Skills,1,47
+Managerial,Skills,1,85
+Entry,Cognitive,1,70
+Entry,Personality,1,55
+Managerial,Personality,1,100
+Technical,Skills,1,85
+Entry,Cognitive,0,71
+Entry,Situational Judgement,1,77
+Graduate,Cognitive,1,81
+Professional,Personality,0,71
+Professional,Situational Judgement,0,59
+Executive,Personality,0,80
+Managerial,Personality,1,65
+Technical,Skills,0,72
+Executive,Personality,1,77
+Entry,Situational Judgement,1,49
+Professional,Skills,0,55
+Entry,Skills,1,67
+Managerial,Skills,0,59
+Entry,Cognitive,0,77
+Technical,Skills,0,79
+Managerial,Personality,0,63
+Executive,Personality,0,56
+Technical,Skills,1,86
+Professional,Situational Judgement,0,95
+Executive,Personality,1,75
+Graduate,Cognitive,1,76
+Technical,Skills,1,99
+Entry,Situational Judgement,1,81
+Technical,Skills,1,82
+Professional,Personality,0,50
+Entry,Situational Judgement,1,54
+Professional,Situational Judgement,0,77
+Entry,Skills,0,74
+Graduate,Cognitive,1,79
+Technical,Cognitive,0,64
+Executive,Skills,0,50
+Managerial,Personality,1,94
+Managerial,Situational Judgement,0,44
+Graduate,Cognitive,1,97
+Managerial,Skills,1,62
+Technical,Skills,0,72
+Managerial,Personality,1,76
+Technical,Cognitive,1,94
+Graduate,Situational Judgement,0,59
+Entry,Skills,0,65
+Technical,Skills,1,82
+Managerial,Personality,0,95
+Technical,Skills,1,77
+Technical,Cognitive,1,81
+Executive,Personality,1,68
+Graduate,Cognitive,0,88
+Graduate,Cognitive,0,85
+Professional,Situational Judgement,1,62
+Technical,Cognitive,0,75
+Technical,Skills,1,95
+Managerial,Personality,1,97
+Managerial,Personality,1,93
+Entry,Personality,1,83
+Graduate,Cognitive,0,64
+Professional,Situational Judgement,0,53
+Technical,Skills,0,80
+Graduate,Cognitive,1,100
+Executive,Personality,0,95
+Professional,Cognitive,1,73
+Entry,Skills,0,49
+Managerial,Personality,1,88
+Technical,Skills,1,66
+Managerial,Personality,1,71
+Executive,Personality,1,91
+Graduate,Cognitive,1,65
+Entry,Cognitive,1,63
+Technical,Cognitive,1,73
+Technical,Cognitive,1,68
+Managerial,Skills,0,65
+Graduate,Situational Judgement,0,87
+Executive,Skills,0,87
+Graduate,Situational Judgement,1,53
+Executive,Personality,1,80
+Executive,Personality,1,74
+Executive,Personality,1,80
+Professional,Situational Judgement,0,92
+Managerial,Situational Judgement,1,100
+Professional,Cognitive,0,76
+Entry,Personality,0,64
+Managerial,Situational Judgement,0,53
+Managerial,Personality,1,81
+Graduate,Situational Judgement,0,75
+Professional,Situational Judgement,0,65
+Entry,Cognitive,1,75
+Technical,Skills,1,70
+Graduate,Cognitive,1,73
+Graduate,Situational Judgement,1,72
+Executive,Skills,1,80
+Managerial,Personality,0,81
+Graduate,Cognitive,1,82
+Technical,Skills,1,84
+Managerial,Personality,1,89
+Technical,Skills,1,87
+Graduate,Cognitive,1,85
+Entry,Skills,1,70
+Graduate,Cognitive,0,84
+Executive,Personality,1,65
+Graduate,Situational Judgement,1,84
+Executive,Personality,1,76
+Professional,Personality,0,82
+Professional,Personality,1,76
+Entry,Situational Judgement,1,75
+Managerial,Personality,1,78
+Entry,Situational Judgement,0,84
+Graduate,Situational Judgement,1,57
+Professional,Cognitive,1,85
+Technical,Cognitive,0,90
+Managerial,Personality,1,65
+Graduate,Situational Judgement,0,39
+Professional,Cognitive,1,96
+Professional,Skills,0,71
+Managerial,Situational Judgement,0,86
+Professional,Skills,0,74
+Professional,Cognitive,0,43
+Technical,Cognitive,1,61
+Technical,Skills,1,85
+Graduate,Cognitive,1,70
+Graduate,Cognitive,0,65
+Graduate,Cognitive,0,91
+Managerial,Situational Judgement,1,52
+Managerial,Situational Judgement,1,69
+Graduate,Cognitive,1,63
+Entry,Situational Judgement,1,67
+Professional,Skills,1,61
+Graduate,Cognitive,1,84
+Entry,Skills,0,50
+Executive,Personality,0,72
+Graduate,Cognitive,1,75
+Entry,Personality,0,85
+Graduate,Situational Judgement,1,79
+Managerial,Situational Judgement,0,77
+Entry,Skills,1,100
+Entry,Personality,0,45
+Technical,Skills,1,87
+Entry,Situational Judgement,1,85
+Executive,Skills,1,51
+Graduate,Cognitive,1,67
+Professional,Personality,0,53
+Professional,Personality,1,85
+Graduate,Cognitive,1,94
+Graduate,Cognitive,1,69
+Managerial,Personality,1,77
+Professional,Personality,0,63
+Managerial,Situational Judgement,1,57
+Managerial,Skills,1,87
+Executive,Personality,1,61
+Managerial,Personality,1,74
+Executive,Personality,0,82
+Professional,Skills,0,77
+Executive,Personality,1,88
+Technical,Skills,1,94
+Graduate,Cognitive,1,79
+Professional,Skills,0,53
+Technical,Cognitive,0,55
+Graduate,Cognitive,1,72
+Professional,Cognitive,1,74
+Entry,Personality,1,92
+Entry,Skills,1,65
+Professional,Cognitive,1,85
+Professional,Skills,0,58
+Managerial,Personality,0,89
+Executive,Personality,1,78
+Executive,Personality,1,76
+Technical,Cognitive,1,93
+Graduate,Cognitive,0,63
+Professional,Situational Judgement,0,86
+Professional,Cognitive,1,78
+Graduate,Cognitive,0,86
+Managerial,Personality,1,80
+Technical,Skills,1,86
+Technical,Cognitive,1,68
+Technical,Skills,1,85
+Managerial,Situational Judgement,0,74
+Entry,Skills,1,64
+Graduate,Cognitive,1,70
+Entry,Personality,0,87
+Professional,Personality,1,60
+Executive,Skills,1,44
+Executive,Personality,1,87
+Executive,Personality,1,82
+Graduate,Situational Judgement,0,75
+Technical,Cognitive,0,72
+Executive,Personality,1,79
+Graduate,Cognitive,0,85
+Graduate,Cognitive,0,86
+Professional,Personality,0,75
+Graduate,Cognitive,1,77
+Technical,Skills,1,87
+Executive,Skills,1,79
+Graduate,Cognitive,1,75
+Entry,Personality,1,61
+Professional,Skills,0,63
+Professional,Skills,0,85
+Managerial,Situational Judgement,0,59
+Graduate,Cognitive,1,92
+Graduate,Cognitive,1,72
+Entry,Situational Judgement,0,85
+Technical,Skills,1,82
+Managerial,Skills,1,58
+Managerial,Personality,0,65
+Executive,Personality,1,97
+Executive,Skills,0,54
+Entry,Cognitive,1,65
+Managerial,Personality,1,61
+Graduate,Situational Judgement,0,62
+Executive,Personality,1,70
+Graduate,Cognitive,0,65
+Managerial,Situational Judgement,1,88
+Technical,Skills,1,76
+Executive,Personality,1,80
+Entry,Personality,0,82
+Technical,Skills,1,68
+Entry,Personality,0,64
+Graduate,Cognitive,1,80
+Technical,Cognitive,0,87
+Managerial,Personality,1,67
+Entry,Cognitive,0,71
+Executive,Skills,1,96
+Professional,Skills,0,79
+Technical,Cognitive,0,83
+Graduate,Situational Judgement,1,75
+Entry,Situational Judgement,0,58
+Technical,Cognitive,1,100
+Graduate,Cognitive,0,86
+Technical,Skills,1,88
+Graduate,Situational Judgement,1,59
+Managerial,Personality,0,89
+Entry,Skills,0,58
+Managerial,Situational Judgement,1,100
+Professional,Personality,0,40
+Professional,Personality,1,82
+Graduate,Cognitive,1,81
+Managerial,Situational Judgement,1,73
+Technical,Cognitive,0,54
+Executive,Skills,1,64
+Professional,Skills,0,81
+Technical,Skills,1,78
+Technical,Skills,0,64
+Managerial,Skills,0,61
+Executive,Personality,1,65
+Graduate,Situational Judgement,1,74
+Executive,Personality,0,89
+Graduate,Cognitive,1,81
+Graduate,Cognitive,0,78
+Executive,Personality,1,70
+Managerial,Skills,1,87
+Executive,Personality,0,64
+Executive,Personality,1,66
+Entry,Personality,0,87
+Technical,Skills,1,97
+Professional,Skills,0,73
+Technical,Skills,0,86
+Executive,Skills,1,64
+Professional,Personality,1,66
+Professional,Personality,0,54
+Technical,Skills,1,86
+Entry,Cognitive,0,69
+Executive,Personality,1,81
+Entry,Skills,0,82
+Executive,Personality,1,66
+Professional,Personality,0,40
+Entry,Situational Judgement,0,67
+Professional,Cognitive,1,62
+Technical,Skills,0,85
+Managerial,Personality,1,66
+Technical,Skills,1,98
+Managerial,Personality,0,49
+Executive,Personality,1,71
+Graduate,Cognitive,1,84
+Technical,Skills,1,82
+Executive,Personality,0,100
+Professional,Situational Judgement,0,77
+Technical,Skills,0,78
+Managerial,Situational Judgement,0,78
+Technical,Skills,1,79
+Professional,Personality,1,47
+Managerial,Personality,1,73
+Entry,Situational Judgement,1,57
+Technical,Cognitive,0,71
+Graduate,Cognitive,1,68
+Managerial,Skills,0,68
+Professional,Cognitive,1,70
+Graduate,Cognitive,0,77
+Executive,Personality,1,82
+Professional,Situational Judgement,1,41
+Technical,Skills,1,69
+Technical,Skills,0,91
+Executive,Personality,1,50
+Executive,Personality,0,59
+Graduate,Cognitive,0,88
+Executive,Personality,1,85
+Professional,Skills,0,54
+Managerial,Personality,1,96
+Professional,Skills,0,67
+Entry,Situational Judgement,1,60
+Entry,Personality,0,68
+Executive,Skills,1,72
+Entry,Skills,0,96
+Entry,Personality,0,59
+Managerial,Skills,0,70
+Entry,Personality,1,56
+Professional,Personality,0,92
+Entry,Situational Judgement,1,78
+Executive,Personality,1,100
+Professional,Cognitive,0,79
+Managerial,Situational Judgement,0,72
+Professional,Personality,1,41
+Technical,Skills,1,81
+Professional,Cognitive,1,68
+Professional,Personality,1,98
+Graduate,Cognitive,0,94
+Technical,Skills,1,77
+Managerial,Situational Judgement,0,83
+Entry,Personality,1,54
+Technical,Skills,0,90
+Managerial,Skills,1,66
+Managerial,Skills,1,41
+Entry,Personality,0,72
+Managerial,Skills,1,81
+Entry,Situational Judgement,0,59
+Technical,Cognitive,1,80
+Managerial,Personality,0,80
+Technical,Skills,1,76
+Entry,Skills,0,60
+Professional,Personality,1,79
+Technical,Cognitive,0,69
+Managerial,Skills,1,49
+Technical,Cognitive,0,88
+Entry,Situational Judgement,0,76
+Executive,Personality,1,60
+Entry,Cognitive,1,87
+Entry,Personality,1,100
+Entry,Personality,0,62
+Executive,Personality,1,83
+Entry,Personality,0,83
+Graduate,Cognitive,1,80
+Managerial,Personality,0,95
+Graduate,Cognitive,1,82
+Graduate,Cognitive,1,85
+Graduate,Cognitive,0,67
+Managerial,Personality,1,68
+Professional,Skills,1,74
+Executive,Personality,1,81
+Technical,Cognitive,0,67
+Executive,Personality,1,60
+Managerial,Personality,0,72
+Managerial,Personality,1,91
+Entry,Skills,0,63
+Executive,Personality,1,87
+Professional,Situational Judgement,1,68
+Graduate,Cognitive,1,91
+Professional,Skills,0,100
+Professional,Skills,0,88
+Technical,Skills,1,85
+Technical,Skills,1,89
+Graduate,Situational Judgement,0,76
+Professional,Skills,0,60
+Entry,Personality,0,57
+Managerial,Skills,1,45
+Technical,Skills,1,84
+Technical,Cognitive,1,75
+Technical,Skills,0,94
+Managerial,Personality,0,83
+Technical,Cognitive,1,52
+Professional,Cognitive,1,53
+Managerial,Personality,1,72
+Technical,Cognitive,0,45
+Graduate,Cognitive,0,65
+Managerial,Personality,1,83
+Entry,Cognitive,1,72
+Professional,Personality,1,75
+Entry,Situational Judgement,0,89
+Entry,Skills,0,61
+Managerial,Personality,0,89
+Entry,Skills,1,60
+Graduate,Situational Judgement,0,76
+Technical,Skills,0,71
+Technical,Skills,0,71
+Professional,Personality,0,97
+Executive,Personality,1,78
+Managerial,Personality,1,87
+Technical,Cognitive,0,66
+Entry,Personality,0,72
+Graduate,Situational Judgement,1,67
+Graduate,Situational Judgement,1,49
+Executive,Personality,1,79
+Graduate,Cognitive,1,89
+Managerial,Situational Judgement,0,63
+Entry,Cognitive,1,92
+Entry,Situational Judgement,0,68
+Entry,Situational Judgement,0,87
+Technical,Cognitive,0,64
+Entry,Personality,1,83
+Executive,Skills,0,47
+Managerial,Skills,0,70
+Professional,Cognitive,0,86
+Entry,Personality,0,61
+Technical,Skills,0,97
+Professional,Skills,0,91
+Managerial,Personality,0,90
+Graduate,Situational Judgement,1,38
+Entry,Cognitive,1,60
+Professional,Situational Judgement,1,47
+Professional,Personality,1,89
+Entry,Personality,0,69
+Technical,Skills,0,89
+Managerial,Personality,1,79
+Executive,Personality,0,85
+Entry,Skills,0,83
+Technical,Skills,1,87
+Technical,Skills,0,81
+Technical,Skills,1,87
+Entry,Cognitive,0,78
+Technical,Skills,0,95
+Managerial,Skills,0,64
+Managerial,Personality,0,97
+Graduate,Cognitive,1,84
+Executive,Personality,1,83
+Technical,Skills,1,90
+Technical,Skills,1,78
+Executive,Skills,1,81
+Professional,Situational Judgement,1,65
+Managerial,Personality,0,48
+Professional,Situational Judgement,0,72
+Entry,Situational Judgement,0,72
+Professional,Cognitive,0,84
+Technical,Skills,1,72
+Graduate,Cognitive,0,54
+Executive,Personality,1,80
+Graduate,Cognitive,1,96
+Entry,Situational Judgement,1,89
+Executive,Personality,0,72
+Technical,Skills,0,76
+Executive,Personality,1,87
+Entry,Situational Judgement,1,74
+Professional,Cognitive,0,75
+Executive,Personality,1,86
+Graduate,Cognitive,0,68
+Managerial,Situational Judgement,0,77
+Managerial,Personality,0,49
+Graduate,Situational Judgement,0,62
+Professional,Cognitive,1,87
+Managerial,Personality,0,75
+Executive,Skills,0,100
+Professional,Cognitive,0,66
+Technical,Cognitive,0,43
+Professional,Situational Judgement,1,77
+Graduate,Cognitive,1,66
+Graduate,Cognitive,1,72
+Managerial,Personality,0,75
+Graduate,Situational Judgement,0,61
+Entry,Cognitive,0,74
+Managerial,Situational Judgement,1,78
+Entry,Skills,0,87
+Graduate,Cognitive,1,88
+Executive,Personality,0,79
+Managerial,Situational Judgement,0,55
+Technical,Cognitive,1,46
+Technical,Skills,1,76
+Executive,Personality,1,61
+Entry,Skills,0,68
+Technical,Skills,1,81
+Executive,Skills,0,62
+Graduate,Cognitive,1,75
+Executive,Personality,1,94
+Executive,Personality,1,93
+Graduate,Situational Judgement,1,83
+Professional,Personality,1,47
+Graduate,Cognitive,1,87
+Professional,Personality,1,74
+Technical,Skills,1,91
+Managerial,Skills,1,59
+Professional,Skills,0,83
+Managerial,Personality,1,93
+Managerial,Personality,1,79
+Executive,Skills,0,77
+Executive,Skills,0,72
+Managerial,Skills,0,78
+Managerial,Situational Judgement,1,55
+Professional,Personality,1,74
+Executive,Personality,1,81
+Professional,Skills,0,83
+Entry,Cognitive,0,73
+Entry,Situational Judgement,1,91
+Technical,Skills,0,86
+Graduate,Situational Judgement,0,82
+Professional,Personality,0,85
+Graduate,Cognitive,1,81
+Executive,Skills,0,62
+Entry,Cognitive,0,86
+Technical,Cognitive,0,64
+Managerial,Personality,0,55
+Executive,Personality,1,69
+Executive,Personality,0,79
+Managerial,Situational Judgement,0,43
+Managerial,Skills,1,49
+Technical,Skills,0,83
+Graduate,Cognitive,0,94
+Technical,Skills,0,85
+Technical,Skills,1,68
+Executive,Personality,1,50
+Executive,Personality,1,79
+Technical,Cognitive,1,84
+Entry,Situational Judgement,1,62
+Executive,Personality,1,80
+Graduate,Situational Judgement,0,89
+Graduate,Cognitive,0,67
+Entry,Personality,0,54
+Managerial,Skills,1,48
+Professional,Personality,0,75
